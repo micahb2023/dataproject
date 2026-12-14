@@ -8,7 +8,7 @@
 - Dataset
 - Methodology
 - Results and Discussion
-- Challenges
+- Challenges and limitations
 - Reference
 
 
@@ -25,15 +25,24 @@ Our project uses two datasets from Kaggle to explore the relationship between so
 The datasets were analyzed separately because they contain different variables and do not provide a shared identifier for matching individual participants. Their results are therefore discussed as findings from two separate datasets.
 
 ## Methodology
+We analyzed the two Kaggle datasets separately because they contain different variables and represent different participant groups. We used Python libraries, including Pandas, NumPy, and Matplotlib, to organize, summarize, and visualize the data. Before analysis, we checked both datasets for missing values and exact duplicate rows. Our initial checks found no missing values or exact duplicate rows.
+
+For the Impact of Social Media on Health dataset, we examined the relationship between sleep duration and mental health scores. We calculated the correlation coefficient with Pandas and used a scatter plot with a linear regression line to visualize the relationship. We also created a box plot to compare sleep-duration distributions across the Negative, Neutral, and Positive Overall_Impact categories.
+
+For the Mental Health and Social Media Balance dataset, we calculated correlation coefficients to examine the relationships between daily screen time and sleep quality, stress, and happiness. We also examined the relationships between sleep quality, stress, and happiness. Scatter plots and linear regression lines were used to display these relationships.
+
+We interpreted correlation coefficients as measures of association. A positive coefficient indicates that two variables tend to increase together, while a negative coefficient indicates that one tends to decrease as the other increases. 
+
+## Results and Discussion
 
 
-## Results
 
-
-
-## Challenges
-
-## Files
+## Challenges and limitations
+Our project had several challenges and limitations:
+- Different datasets and measures: The two datasets describe different groups of people and use different measures. For example, one includes average daily social media use and sleep duration, while the other includes screen time and sleep quality. We analyzed them separately because they could not be combined into one consistent dataset. This also means that results from the two datasets should not be compared as if they came from the same group of people.
+- Self-reported measures: The datasets include reported scores for sleep quality, stress, happiness, and mental health. These scores describe participants’ reported experiences, but they are not clinical diagnoses or objective measurements. Responses may also differ in how participants understand or use the rating scales.
+- Correlation does not show causation: Our analysis found relationships between several measures, such as screen time and sleep quality, and sleep duration and mental health scores. However, correlation cannot show that one factor caused another. Other factors that we did not analyze may be related to both social media habits and well-being.
+- Measures of screen time may differ: Daily screen time and average daily social media use are not necessarily the same measure. Screen time may include activities beyond social media, depending on how the question was defined. Therefore, findings from these two measures should be interpreted separately.
 
 ## Reference
 
