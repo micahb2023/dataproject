@@ -1,0 +1,1706 @@
+,Student_ID,Age,Gender,Academic_Level,Country,Avg_Daily_Usage_Hours,Most_Used_Platform,Affects_Academic_Performance,Sleep_Hours_Per_Night,Mental_Health_Score,Overall_Impact
+0,232,21,Male,Undergraduate,Other,4.0,Facebook,No,6.7,6.8,Neutral
+1,564,23,Female,Undergraduate,Other,1.6,LinkedIn,No,8.6,7.6,Positive
+2,788,22,Male,Graduate,Canada,4.6,Instagram,No,6.7,7.0,Neutral
+3,686,18,Male,Undergraduate,Other,7.0,Snapchat,Yes,5.4,5.3,Negative
+4,608,24,Female,High School,Other,7.5,Facebook,Yes,5.0,4.4,Negative
+5,370,19,Female,High School,Other,4.1,Twitter,Yes,6.8,6.8,Neutral
+6,862,22,Female,Graduate,Other,8.0,Instagram,Yes,5.2,5.3,Negative
+7,520,21,Female,Graduate,Other,6.0,Facebook,Yes,5.7,4.7,Negative
+8,703,24,Male,Undergraduate,USA,4.7,YouTube,No,7.0,6.2,Neutral
+9,33,19,Male,High School,Other,3.6,TikTok,No,8.1,8.6,Positive
+10,519,18,Male,Graduate,Other,4.1,LinkedIn,No,7.3,6.8,Neutral
+11,738,18,Male,High School,Other,7.6,Snapchat,Yes,5.3,5.5,Negative
+12,119,20,Male,Undergraduate,Other,2.4,Facebook,No,8.8,8.5,Positive
+13,287,23,Female,Undergraduate,Other,6.2,LinkedIn,No,5.3,5.4,Negative
+14,610,24,Male,Graduate,India,2.7,Instagram,No,8.6,7.8,Positive
+15,383,18,Female,Graduate,Other,5.2,Twitter,Yes,7.0,6.3,Neutral
+16,699,22,Female,Graduate,USA,6.5,YouTube,Yes,5.4,5.0,Negative
+17,302,21,Male,High School,Australia,6.8,YouTube,Yes,5.7,5.0,Negative
+18,277,21,Male,Graduate,Canada,6.9,Facebook,Yes,5.9,5.0,Negative
+19,631,20,Male,Undergraduate,Other,5.5,Instagram,No,6.8,6.8,Neutral
+20,567,23,Female,High School,Other,2.0,Facebook,No,7.9,7.1,Positive
+21,110,19,Female,Undergraduate,Other,5.1,Snapchat,Yes,7.1,6.5,Neutral
+22,261,24,Male,Undergraduate,Other,2.0,Facebook,Yes,7.8,8.5,Positive
+23,691,23,Male,Undergraduate,India,2.0,TikTok,No,7.2,8.6,Positive
+24,109,23,Female,Graduate,Other,7.1,LinkedIn,Yes,5.4,5.1,Negative
+25,537,21,Male,Undergraduate,Other,6.2,Instagram,Yes,4.7,5.7,Negative
+26,824,20,Female,Undergraduate,Other,2.8,LinkedIn,No,8.3,8.2,Positive
+27,270,21,Female,High School,Other,7.4,TikTok,Yes,4.6,4.7,Negative
+28,932,20,Female,Graduate,USA,5.6,TikTok,Yes,5.7,5.1,Negative
+29,2,23,Female,Undergraduate,USA,2.7,YouTube,No,7.8,7.7,Positive
+30,808,20,Male,High School,Australia,7.3,YouTube,No,6.0,5.7,Negative
+31,143,24,Male,Graduate,Other,2.3,Snapchat,No,8.2,8.1,Positive
+32,671,19,Male,High School,India,5.6,LinkedIn,No,6.9,6.6,Neutral
+33,363,22,Female,Graduate,India,7.5,Facebook,Yes,5.2,4.0,Negative
+34,725,24,Male,High School,UK,5.9,TikTok,No,5.9,4.9,Negative
+35,120,18,Male,Undergraduate,UK,6.8,Instagram,Yes,5.5,4.2,Negative
+36,925,23,Male,High School,Other,6.7,Snapchat,Yes,5.5,5.0,Negative
+37,223,22,Male,Graduate,Other,4.5,Instagram,No,6.1,6.6,Neutral
+38,305,22,Male,Graduate,USA,5.7,LinkedIn,Yes,6.8,6.3,Neutral
+39,70,19,Female,Undergraduate,Other,2.3,Facebook,No,8.0,8.5,Positive
+40,890,24,Male,Undergraduate,Other,8.3,Twitter,Yes,5.5,4.3,Negative
+41,84,21,Female,Undergraduate,Other,6.5,Twitter,Yes,5.7,4.2,Negative
+42,246,22,Female,Graduate,Other,6.9,Twitter,Yes,5.3,4.5,Negative
+43,64,20,Male,Undergraduate,Other,8.1,TikTok,No,4.5,5.7,Negative
+44,851,20,Female,High School,Other,7.2,Instagram,No,4.8,4.2,Negative
+45,827,20,Male,Graduate,Other,4.1,Twitter,Yes,6.6,6.7,Neutral
+46,104,18,Male,Graduate,Other,7.2,LinkedIn,Yes,4.5,5.9,Negative
+47,103,19,Female,High School,Other,5.2,Twitter,No,7.5,6.4,Neutral
+48,577,20,Male,High School,UK,7.4,Instagram,Yes,5.2,5.0,Negative
+49,692,21,Male,High School,Germany,3.6,Instagram,No,7.1,8.5,Positive
+50,124,22,Female,High School,Other,8.0,YouTube,Yes,5.4,4.7,Negative
+51,78,19,Female,Undergraduate,Other,7.9,Twitter,No,5.0,4.9,Negative
+52,315,21,Female,Undergraduate,India,6.8,YouTube,Yes,5.3,4.6,Negative
+53,483,22,Male,High School,Australia,7.3,Twitter,Yes,5.5,4.7,Negative
+54,512,21,Male,Undergraduate,Other,3.4,LinkedIn,No,8.6,8.8,Positive
+55,147,21,Female,Graduate,UK,4.4,LinkedIn,Yes,6.4,6.6,Neutral
+56,603,22,Male,Graduate,Other,5.9,Twitter,No,4.7,5.4,Negative
+57,102,23,Male,Graduate,UK,6.0,TikTok,No,4.8,5.5,Negative
+58,654,24,Female,High School,Other,3.0,TikTok,No,8.1,8.0,Positive
+59,614,19,Male,High School,Other,2.7,Instagram,No,8.5,7.6,Positive
+60,552,24,Male,Undergraduate,Other,1.7,Instagram,No,7.7,8.7,Positive
+61,441,22,Female,Graduate,Other,6.2,YouTube,Yes,5.3,5.5,Negative
+62,847,21,Male,Undergraduate,Other,1.8,TikTok,No,7.9,8.1,Positive
+63,23,24,Female,High School,Other,7.1,Twitter,Yes,5.2,4.8,Negative
+64,46,20,Female,High School,India,6.5,Snapchat,Yes,5.7,4.1,Negative
+65,620,22,Male,High School,Other,7.6,Snapchat,Yes,5.9,6.0,Negative
+66,845,19,Female,High School,Other,4.9,LinkedIn,No,6.8,6.6,Neutral
+67,434,24,Female,High School,Other,8.2,Instagram,No,5.3,4.4,Negative
+68,933,21,Male,Undergraduate,Other,5.2,Snapchat,Yes,6.4,6.1,Neutral
+69,7,19,Female,Graduate,Other,2.9,Instagram,No,7.9,7.7,Positive
+70,30,23,Female,High School,Other,4.4,YouTube,No,7.3,6.2,Neutral
+71,395,20,Female,Undergraduate,Other,4.0,Snapchat,No,7.5,7.2,Positive
+72,425,23,Male,High School,Other,6.4,TikTok,Yes,5.2,4.6,Negative
+73,865,22,Male,Undergraduate,UK,8.2,Facebook,Yes,4.6,4.1,Negative
+74,776,22,Male,Undergraduate,Other,5.1,Twitter,No,6.5,6.9,Neutral
+75,867,19,Male,Graduate,Other,2.5,YouTube,No,7.6,8.4,Positive
+76,295,22,Male,High School,Other,6.5,Facebook,No,5.8,5.5,Negative
+77,786,24,Female,Graduate,Australia,7.5,YouTube,Yes,4.7,5.3,Negative
+78,809,24,Male,Graduate,Other,3.2,LinkedIn,No,7.1,8.6,Positive
+79,156,23,Male,Undergraduate,Germany,7.3,Facebook,Yes,5.7,5.3,Negative
+80,778,18,Female,High School,USA,5.7,Instagram,No,5.1,4.9,Negative
+81,814,23,Female,Undergraduate,Other,4.7,Instagram,Yes,6.1,6.6,Neutral
+82,100,22,Male,Graduate,Other,5.9,Twitter,No,6.0,7.0,Neutral
+83,732,18,Male,High School,Other,7.4,YouTube,Yes,5.0,4.7,Negative
+84,43,18,Male,Undergraduate,India,8.4,TikTok,Yes,5.9,5.3,Negative
+85,708,19,Male,Undergraduate,India,8.1,Instagram,Yes,4.8,4.1,Negative
+86,337,22,Female,Undergraduate,Other,3.6,LinkedIn,No,8.6,8.6,Positive
+87,904,20,Male,High School,Canada,5.8,Twitter,Yes,5.6,5.5,Negative
+88,201,21,Female,Undergraduate,USA,8.0,Snapchat,Yes,5.8,5.1,Negative
+89,790,23,Male,High School,India,5.7,Snapchat,No,5.9,5.2,Negative
+90,335,18,Male,Undergraduate,Australia,8.0,TikTok,No,4.6,5.8,Negative
+91,230,23,Male,Undergraduate,UK,3.7,Instagram,No,8.4,7.2,Positive
+92,4,20,Male,Undergraduate,Other,3.4,Facebook,Yes,8.6,8.7,Positive
+93,161,23,Female,Graduate,Australia,3.3,Facebook,Yes,8.6,8.3,Positive
+94,73,18,Female,Undergraduate,Canada,3.1,Snapchat,No,7.8,7.5,Positive
+95,489,21,Male,Graduate,Other,8.2,LinkedIn,Yes,6.0,5.4,Negative
+96,679,20,Male,Graduate,USA,4.1,LinkedIn,No,7.2,6.8,Neutral
+97,118,18,Female,High School,Other,3.5,TikTok,No,7.0,6.5,Neutral
+98,130,21,Male,High School,Other,5.9,Facebook,No,6.0,6.7,Neutral
+99,970,22,Male,High School,Germany,5.6,YouTube,Yes,5.6,5.7,Negative
+100,220,22,Male,Graduate,Canada,3.8,YouTube,No,7.5,7.9,Positive
+101,209,20,Male,Undergraduate,Other,3.8,Facebook,No,7.6,8.7,Positive
+102,188,21,Female,Graduate,Other,5.8,Facebook,Yes,5.8,4.9,Negative
+103,706,18,Male,Undergraduate,Other,3.7,Snapchat,Yes,7.5,7.0,Positive
+104,328,20,Female,High School,Other,2.9,LinkedIn,No,8.3,8.4,Positive
+105,662,21,Male,High School,India,4.5,LinkedIn,Yes,7.5,7.0,Neutral
+106,400,21,Male,High School,Other,3.8,Snapchat,Yes,7.2,6.1,Neutral
+107,931,20,Male,Undergraduate,Other,2.9,Twitter,No,8.2,7.6,Positive
+108,752,23,Male,Undergraduate,Other,5.0,Twitter,No,6.7,6.8,Neutral
+109,542,21,Male,Undergraduate,Other,6.5,Instagram,Yes,5.6,4.3,Negative
+110,570,22,Female,High School,UK,3.6,Instagram,Yes,7.1,6.0,Neutral
+111,369,18,Male,Graduate,Other,6.9,LinkedIn,Yes,5.9,4.9,Negative
+112,48,23,Female,Graduate,Other,2.3,TikTok,No,8.3,8.8,Positive
+113,444,19,Male,Undergraduate,Other,2.6,Snapchat,No,7.8,8.8,Positive
+114,352,22,Male,Graduate,Other,6.2,Instagram,Yes,4.8,5.9,Negative
+115,644,24,Female,Graduate,Australia,3.8,Instagram,No,7.3,6.5,Neutral
+116,296,20,Female,Graduate,Other,7.5,Instagram,Yes,4.7,4.6,Negative
+117,866,20,Male,Graduate,India,3.8,Instagram,No,8.2,7.8,Positive
+118,183,21,Female,Undergraduate,Other,8.4,TikTok,No,5.3,5.9,Negative
+119,557,24,Female,Undergraduate,Other,5.9,Twitter,Yes,4.9,4.1,Negative
+120,971,22,Male,High School,Australia,6.0,YouTube,Yes,6.8,6.9,Neutral
+121,458,23,Male,Undergraduate,Other,3.5,TikTok,Yes,8.5,7.3,Positive
+122,864,21,Male,Undergraduate,Other,3.1,LinkedIn,No,8.5,8.5,Positive
+123,504,19,Female,Undergraduate,Canada,4.5,Instagram,Yes,6.1,6.6,Neutral
+124,987,21,Female,Graduate,Other,5.6,Instagram,Yes,5.4,5.1,Negative
+125,419,21,Female,Undergraduate,Other,3.6,Facebook,No,7.2,9.0,Positive
+126,869,18,Male,Undergraduate,UK,7.3,LinkedIn,No,5.3,4.0,Negative
+127,117,21,Female,High School,Other,8.3,YouTube,Yes,5.1,4.2,Negative
+128,800,20,Female,High School,India,5.1,LinkedIn,No,6.3,6.1,Neutral
+129,6,24,Female,Undergraduate,India,3.4,YouTube,No,8.0,7.5,Positive
+130,558,22,Female,High School,Other,8.0,Instagram,Yes,4.9,4.0,Negative
+131,983,18,Male,High School,Other,3.7,LinkedIn,Yes,6.9,6.9,Neutral
+132,79,18,Female,Graduate,Other,3.3,Instagram,No,8.3,8.5,Positive
+133,225,21,Male,High School,Other,5.3,Twitter,Yes,7.3,6.7,Neutral
+134,3,23,Female,High School,USA,3.8,Instagram,No,7.4,7.1,Positive
+135,634,24,Male,High School,Other,3.7,Instagram,No,7.4,8.7,Positive
+136,712,22,Female,High School,Other,1.9,Twitter,No,9.0,8.6,Positive
+137,656,21,Female,Undergraduate,Germany,4.4,Facebook,Yes,6.5,6.5,Neutral
+138,873,18,Female,Graduate,UK,4.0,LinkedIn,No,6.9,6.1,Neutral
+139,975,20,Male,Undergraduate,Other,5.6,YouTube,Yes,5.3,5.4,Negative
+140,469,22,Female,High School,Other,3.2,YouTube,No,8.3,7.5,Positive
+141,421,21,Female,Undergraduate,UK,6.1,Snapchat,Yes,4.5,4.1,Negative
+142,325,18,Female,Graduate,Australia,5.3,TikTok,Yes,7.1,6.4,Neutral
+143,76,18,Female,Undergraduate,Other,5.6,LinkedIn,Yes,5.9,5.2,Negative
+144,371,24,Male,Undergraduate,Other,6.3,TikTok,Yes,5.5,5.6,Negative
+145,617,23,Female,High School,Other,5.8,Snapchat,No,6.9,6.1,Neutral
+146,101,23,Male,Undergraduate,Canada,2.8,Twitter,Yes,7.7,8.1,Positive
+147,831,18,Female,Undergraduate,Other,6.5,YouTube,No,5.6,4.3,Negative
+148,900,23,Female,Undergraduate,Australia,4.6,Snapchat,Yes,6.9,6.6,Neutral
+149,828,18,Female,Undergraduate,USA,7.0,TikTok,No,4.9,5.4,Negative
+150,312,18,Male,Undergraduate,Other,1.8,Twitter,No,8.0,8.0,Positive
+151,583,18,Male,High School,Other,3.7,Instagram,No,6.3,6.5,Neutral
+152,285,18,Male,Graduate,Other,7.9,TikTok,Yes,5.9,4.7,Negative
+153,267,22,Male,Undergraduate,India,4.6,Snapchat,Yes,6.6,6.9,Neutral
+154,460,20,Female,Undergraduate,Other,8.2,Twitter,Yes,5.8,4.6,Negative
+155,248,21,Female,Undergraduate,Other,8.4,TikTok,No,5.9,5.0,Negative
+156,652,22,Female,Undergraduate,Other,3.7,TikTok,Yes,7.1,6.7,Neutral
+157,385,23,Female,Graduate,Other,7.3,TikTok,Yes,5.5,5.7,Negative
+158,909,24,Female,Undergraduate,Other,2.9,Twitter,Yes,7.7,8.1,Positive
+159,422,18,Male,Undergraduate,Other,1.8,Twitter,No,8.9,8.6,Positive
+160,767,23,Female,Undergraduate,Other,6.3,Snapchat,Yes,5.7,5.9,Negative
+161,950,19,Male,Undergraduate,Other,3.4,YouTube,No,8.6,7.6,Positive
+162,16,24,Male,High School,Other,5.7,Facebook,Yes,6.8,6.6,Neutral
+163,546,24,Female,Graduate,Other,3.8,Facebook,No,7.4,6.3,Neutral
+164,199,21,Male,High School,Other,3.6,TikTok,No,7.4,7.8,Positive
+165,496,18,Female,Graduate,Other,6.5,Facebook,No,4.7,4.8,Negative
+166,364,24,Female,Undergraduate,Other,7.8,YouTube,Yes,5.4,5.6,Negative
+167,587,22,Male,Graduate,USA,3.7,TikTok,No,7.1,7.5,Positive
+168,838,18,Male,High School,Other,3.7,LinkedIn,Yes,6.7,6.2,Neutral
+169,155,19,Male,Undergraduate,India,5.7,Facebook,Yes,7.2,6.2,Neutral
+170,956,18,Female,Undergraduate,USA,3.3,Facebook,No,8.0,8.8,Positive
+171,632,21,Female,Undergraduate,Other,3.3,Facebook,No,8.2,8.6,Positive
+172,897,20,Male,Undergraduate,Other,1.8,Snapchat,No,8.5,7.5,Positive
+173,457,23,Female,Graduate,Canada,5.4,Snapchat,Yes,7.1,6.5,Neutral
+174,358,20,Female,High School,Other,5.9,YouTube,Yes,4.9,5.1,Negative
+175,842,20,Male,High School,Australia,3.3,LinkedIn,No,8.8,7.9,Positive
+176,432,24,Male,Undergraduate,Other,7.2,Snapchat,Yes,4.7,5.4,Negative
+177,688,18,Male,Graduate,Other,1.6,Snapchat,No,8.1,8.6,Positive
+178,777,24,Female,High School,Other,3.4,YouTube,No,8.2,8.2,Positive
+179,982,22,Female,Undergraduate,Other,2.6,Twitter,No,7.5,8.5,Positive
+180,548,20,Female,Undergraduate,USA,5.1,Twitter,Yes,6.5,6.9,Neutral
+181,15,23,Female,Undergraduate,Other,5.8,Instagram,No,6.2,6.2,Neutral
+182,815,19,Male,Undergraduate,Australia,4.3,Instagram,Yes,6.7,6.3,Neutral
+183,914,20,Female,Undergraduate,Other,2.5,TikTok,Yes,7.7,8.5,Positive
+184,375,22,Female,Graduate,Other,5.8,YouTube,Yes,6.0,4.7,Negative
+185,859,20,Male,High School,Other,2.5,LinkedIn,No,7.4,8.2,Positive
+186,834,19,Female,Graduate,Australia,6.4,TikTok,Yes,5.5,4.4,Negative
+187,965,20,Male,Undergraduate,Other,7.8,Twitter,Yes,5.2,5.2,Negative
+188,678,20,Male,Graduate,USA,6.5,Twitter,Yes,4.5,4.2,Negative
+189,791,22,Female,Graduate,India,3.0,YouTube,Yes,8.9,7.1,Positive
+190,377,24,Female,Undergraduate,Other,1.5,Facebook,Yes,7.2,7.6,Positive
+191,368,19,Female,Undergraduate,Other,8.1,TikTok,Yes,5.6,5.5,Negative
+192,193,21,Female,High School,Other,2.6,Snapchat,Yes,7.4,7.4,Positive
+193,782,18,Male,High School,Other,2.7,Snapchat,No,8.5,7.6,Positive
+194,442,23,Female,Undergraduate,Other,2.4,Snapchat,Yes,7.6,7.6,Positive
+195,722,23,Female,High School,Other,6.6,TikTok,Yes,6.0,5.0,Negative
+196,674,22,Male,Undergraduate,USA,3.8,YouTube,No,7.9,7.3,Positive
+197,174,21,Female,Graduate,USA,5.8,LinkedIn,No,7.0,6.4,Neutral
+198,374,20,Male,Undergraduate,Other,8.2,LinkedIn,Yes,6.0,5.7,Negative
+199,348,22,Male,High School,Other,4.5,Facebook,Yes,6.0,6.3,Neutral
+200,730,18,Female,Graduate,Other,5.6,Twitter,Yes,4.8,5.9,Negative
+201,281,20,Male,High School,Other,3.5,TikTok,No,7.9,7.8,Positive
+202,957,23,Female,Graduate,Other,2.9,YouTube,Yes,7.3,8.5,Positive
+203,819,19,Male,Undergraduate,USA,6.6,TikTok,Yes,5.9,5.0,Negative
+204,27,24,Male,Undergraduate,India,8.0,Twitter,Yes,5.1,5.3,Negative
+205,639,18,Male,Undergraduate,Other,7.3,LinkedIn,Yes,5.1,4.1,Negative
+206,826,19,Female,High School,Other,2.5,Twitter,No,7.3,8.3,Positive
+207,723,19,Male,Graduate,Canada,2.6,TikTok,No,8.4,8.2,Positive
+208,206,24,Male,Graduate,India,2.3,Twitter,No,8.3,8.9,Positive
+209,28,21,Male,Undergraduate,Other,5.3,Twitter,Yes,7.3,6.1,Neutral
+210,728,19,Female,High School,Other,7.7,Snapchat,Yes,5.7,5.3,Negative
+211,594,19,Female,High School,Other,4.6,Snapchat,No,6.2,6.2,Neutral
+212,153,21,Male,Graduate,Other,5.9,YouTube,No,7.1,6.4,Neutral
+213,784,18,Male,High School,Other,7.5,LinkedIn,Yes,5.0,5.4,Negative
+214,913,18,Male,Graduate,Canada,6.3,LinkedIn,Yes,6.0,6.0,Negative
+215,11,19,Male,Graduate,Other,5.3,YouTube,No,7.0,6.7,Neutral
+216,451,23,Female,Undergraduate,Other,1.6,TikTok,Yes,8.7,8.9,Positive
+217,985,20,Male,High School,Other,6.5,LinkedIn,Yes,4.5,4.7,Negative
+218,724,20,Female,Undergraduate,Other,8.2,Twitter,Yes,5.0,5.9,Negative
+219,239,23,Male,High School,Other,6.1,LinkedIn,Yes,5.9,4.8,Negative
+220,160,22,Male,Undergraduate,Other,5.7,LinkedIn,No,7.3,6.9,Neutral
+221,793,19,Female,Undergraduate,Other,5.1,Twitter,Yes,7.1,6.6,Neutral
+222,389,24,Male,Graduate,Other,3.8,Twitter,Yes,6.3,6.2,Neutral
+223,437,20,Male,Graduate,India,5.7,YouTube,Yes,5.1,4.2,Negative
+224,935,20,Female,Graduate,UK,6.6,Facebook,Yes,5.3,4.6,Negative
+225,321,20,Male,Undergraduate,USA,8.3,Instagram,Yes,5.1,5.8,Negative
+226,186,20,Male,Graduate,Other,7.1,Instagram,Yes,6.0,4.5,Negative
+227,123,18,Male,Graduate,Other,3.0,Facebook,No,8.4,7.9,Positive
+228,198,22,Male,Graduate,Other,8.5,Instagram,No,6.0,5.3,Negative
+229,111,24,Female,Graduate,Other,3.5,Twitter,No,7.2,7.3,Positive
+230,743,18,Female,Undergraduate,USA,3.8,Twitter,No,8.4,7.2,Positive
+231,953,19,Male,Undergraduate,Other,2.0,Instagram,No,7.1,8.2,Positive
+232,998,18,Female,Graduate,Other,4.2,Twitter,Yes,6.9,6.8,Neutral
+233,802,21,Female,High School,Other,4.5,YouTube,No,6.1,6.3,Neutral
+234,742,24,Female,Undergraduate,Other,4.2,YouTube,No,7.3,6.1,Neutral
+235,224,24,Female,High School,Other,5.6,Facebook,Yes,5.5,4.1,Negative
+236,131,21,Female,Undergraduate,India,3.1,Facebook,Yes,7.2,8.5,Positive
+237,169,19,Female,Undergraduate,Other,5.9,Instagram,No,5.5,4.0,Negative
+238,382,22,Female,High School,India,7.5,YouTube,Yes,5.5,4.7,Negative
+239,918,20,Male,Graduate,Other,3.8,Snapchat,No,6.7,6.2,Neutral
+240,593,21,Female,High School,Other,3.3,LinkedIn,No,8.9,7.9,Positive
+241,52,24,Male,Graduate,Other,4.1,Facebook,No,6.1,6.0,Neutral
+242,90,19,Female,Undergraduate,Other,6.8,YouTube,Yes,5.6,5.0,Negative
+243,60,23,Male,High School,Other,3.5,Snapchat,No,7.0,6.0,Neutral
+244,338,19,Male,High School,Canada,3.4,YouTube,Yes,8.5,8.0,Positive
+245,452,19,Male,High School,Other,5.8,LinkedIn,Yes,6.3,6.4,Neutral
+246,736,19,Female,High School,India,6.0,TikTok,Yes,6.8,6.5,Neutral
+247,746,23,Female,High School,Other,3.0,TikTok,No,8.6,7.7,Positive
+248,44,19,Male,Undergraduate,USA,5.0,Twitter,No,7.5,6.6,Neutral
+249,773,24,Female,Graduate,India,5.5,Twitter,Yes,4.6,5.1,Negative
+250,721,20,Female,Undergraduate,India,5.3,TikTok,Yes,6.0,6.5,Neutral
+251,129,21,Male,Undergraduate,Canada,5.6,Facebook,No,6.0,6.3,Neutral
+252,606,19,Female,Undergraduate,India,5.8,Facebook,Yes,7.4,6.5,Neutral
+253,961,18,Male,Undergraduate,Other,2.2,Twitter,No,8.3,7.4,Positive
+254,780,24,Male,Graduate,Other,1.7,LinkedIn,No,8.4,7.6,Positive
+255,215,21,Male,High School,India,3.0,Instagram,No,7.2,7.2,Positive
+256,290,18,Female,Graduate,Other,4.7,TikTok,No,6.6,7.0,Neutral
+257,53,23,Male,Graduate,Other,6.2,YouTube,No,5.9,5.6,Negative
+258,408,18,Male,Graduate,Other,6.2,TikTok,Yes,5.9,4.9,Negative
+259,310,20,Female,Graduate,Other,1.9,Instagram,No,7.8,7.8,Positive
+260,702,23,Male,High School,UK,2.6,LinkedIn,No,8.8,8.1,Positive
+261,660,18,Male,High School,Other,5.9,Facebook,No,6.1,6.2,Neutral
+262,14,20,Male,Undergraduate,Other,3.9,LinkedIn,No,6.9,6.6,Neutral
+263,288,22,Female,High School,India,7.1,Instagram,No,5.1,4.1,Negative
+264,350,19,Male,Undergraduate,USA,3.9,Twitter,Yes,6.1,6.0,Neutral
+265,611,20,Male,Undergraduate,Other,8.0,TikTok,No,4.9,4.8,Negative
+266,735,24,Male,Graduate,Other,5.9,Snapchat,No,6.1,6.1,Neutral
+267,402,24,Female,High School,Australia,8.4,Facebook,Yes,5.9,5.5,Negative
+268,488,21,Female,Graduate,Other,7.5,YouTube,Yes,4.7,6.0,Negative
+269,524,20,Female,Graduate,Australia,7.5,Snapchat,Yes,5.2,4.8,Negative
+270,535,19,Male,High School,India,5.3,Snapchat,Yes,7.0,6.8,Neutral
+271,431,18,Male,Undergraduate,Canada,6.2,Twitter,No,4.7,4.2,Negative
+272,664,19,Male,High School,Other,5.2,Facebook,Yes,6.5,6.1,Neutral
+273,572,21,Male,Undergraduate,Other,5.5,Facebook,Yes,5.7,6.0,Negative
+274,428,20,Male,Undergraduate,Canada,7.9,Instagram,Yes,4.7,5.2,Negative
+275,430,23,Male,Graduate,Other,7.7,Snapchat,Yes,5.3,4.5,Negative
+276,238,20,Male,High School,Other,3.9,YouTube,Yes,6.7,6.0,Neutral
+277,179,21,Female,High School,Other,3.9,LinkedIn,Yes,6.9,6.1,Neutral
+278,289,21,Female,High School,Canada,5.9,YouTube,Yes,6.0,5.1,Negative
+279,958,18,Male,High School,Other,3.8,Facebook,No,8.4,8.3,Positive
+280,991,19,Male,Undergraduate,Other,7.4,TikTok,Yes,5.5,4.1,Negative
+281,894,20,Female,Undergraduate,Other,7.2,LinkedIn,Yes,5.9,4.2,Negative
+282,22,19,Male,Undergraduate,Other,6.1,TikTok,Yes,4.6,4.9,Negative
+283,919,22,Male,High School,India,3.9,Facebook,No,8.6,8.3,Positive
+284,487,20,Female,Undergraduate,Australia,5.6,LinkedIn,Yes,4.9,5.9,Negative
+285,177,22,Female,High School,Other,6.3,Snapchat,Yes,5.1,5.7,Negative
+286,405,22,Female,Graduate,Other,2.3,Facebook,No,9.0,7.1,Positive
+287,45,19,Male,Undergraduate,India,6.4,YouTube,Yes,5.9,5.9,Negative
+288,682,19,Female,High School,USA,5.2,YouTube,No,7.0,6.7,Neutral
+289,698,21,Female,Graduate,Germany,7.1,LinkedIn,Yes,5.5,4.4,Negative
+290,384,23,Female,Undergraduate,India,6.1,Instagram,Yes,4.6,5.2,Negative
+291,677,20,Male,High School,Other,7.9,Twitter,Yes,5.4,5.3,Negative
+292,858,19,Female,High School,Canada,7.4,Twitter,Yes,4.6,5.8,Negative
+293,283,20,Female,Graduate,UK,7.1,TikTok,Yes,5.9,4.2,Negative
+294,718,24,Male,Undergraduate,Other,5.2,YouTube,Yes,6.5,6.0,Neutral
+295,936,21,Male,Graduate,Other,5.8,Twitter,No,5.4,4.9,Negative
+296,98,21,Female,High School,Other,5.8,YouTube,Yes,4.9,4.1,Negative
+297,895,19,Female,Undergraduate,Other,2.2,Twitter,No,7.6,8.9,Positive
+298,242,24,Male,Graduate,Germany,6.9,Snapchat,Yes,5.3,4.3,Negative
+299,602,22,Female,High School,Other,6.9,Snapchat,Yes,4.6,4.3,Negative
+300,207,20,Female,Undergraduate,Other,6.3,Facebook,Yes,5.9,5.3,Negative
+301,185,24,Female,High School,Other,4.4,Twitter,No,6.2,6.2,Neutral
+302,286,23,Male,Undergraduate,Germany,3.2,TikTok,No,8.9,8.0,Positive
+303,926,21,Female,High School,UK,7.6,Facebook,No,5.9,4.7,Negative
+304,65,22,Female,Graduate,Other,3.5,Instagram,Yes,8.7,8.0,Positive
+305,214,24,Male,High School,Australia,4.6,Snapchat,Yes,6.4,6.8,Neutral
+306,997,21,Female,Undergraduate,Other,6.1,Twitter,Yes,4.5,5.3,Negative
+307,166,22,Male,Undergraduate,Other,3.3,TikTok,No,8.2,7.4,Positive
+308,213,24,Male,High School,Other,5.2,LinkedIn,Yes,6.9,6.9,Neutral
+309,977,20,Female,Graduate,UK,5.9,LinkedIn,Yes,5.5,4.3,Negative
+310,856,23,Female,Undergraduate,Other,6.1,Twitter,Yes,5.1,4.9,Negative
+311,24,21,Male,Graduate,Other,3.9,TikTok,No,7.7,7.5,Positive
+312,745,20,Male,Undergraduate,Other,7.2,Facebook,Yes,4.6,4.4,Negative
+313,574,22,Female,Undergraduate,Other,7.9,LinkedIn,No,5.6,5.3,Negative
+314,467,18,Female,Undergraduate,Other,7.5,TikTok,Yes,5.8,4.6,Negative
+315,157,24,Female,Undergraduate,USA,6.4,Twitter,Yes,6.0,5.2,Negative
+316,596,21,Male,Undergraduate,India,7.6,Facebook,Yes,5.8,4.8,Negative
+317,41,18,Female,High School,Other,5.8,Twitter,Yes,5.0,5.6,Negative
+318,618,23,Female,Graduate,Canada,2.8,Twitter,No,7.4,8.4,Positive
+319,392,20,Male,Undergraduate,UK,6.3,Facebook,No,4.7,4.3,Negative
+320,753,23,Female,Undergraduate,Canada,4.3,Snapchat,Yes,7.4,6.1,Neutral
+321,530,20,Female,High School,Germany,8.2,Snapchat,Yes,4.8,4.0,Negative
+322,518,18,Male,Graduate,Other,6.9,Twitter,Yes,5.9,4.1,Negative
+323,459,22,Male,Undergraduate,Other,5.7,Facebook,Yes,4.6,4.8,Negative
+324,116,24,Female,High School,Other,5.9,TikTok,No,5.8,5.6,Negative
+325,599,22,Female,High School,Other,1.9,Snapchat,No,8.4,8.1,Positive
+326,272,23,Male,High School,Other,7.7,Snapchat,Yes,5.1,5.7,Negative
+327,630,24,Male,Undergraduate,Other,3.2,Twitter,No,7.8,8.4,Positive
+328,672,24,Female,Graduate,Other,1.7,TikTok,No,8.7,8.0,Positive
+329,453,21,Male,Graduate,India,7.8,TikTok,Yes,5.0,4.5,Negative
+330,549,21,Male,High School,Germany,1.9,Instagram,Yes,8.7,8.1,Positive
+331,462,19,Male,Graduate,USA,7.5,TikTok,Yes,4.9,4.2,Negative
+332,426,21,Male,Undergraduate,USA,7.1,YouTube,Yes,5.9,4.7,Negative
+333,750,20,Female,High School,Canada,4.3,Facebook,No,6.4,6.2,Neutral
+334,31,23,Male,Undergraduate,Other,8.2,Twitter,No,5.7,4.9,Negative
+335,391,21,Female,Undergraduate,Other,8.3,TikTok,No,4.6,4.8,Negative
+336,247,18,Female,High School,Other,8.1,Facebook,No,4.7,5.6,Negative
+337,219,19,Male,High School,Other,4.8,TikTok,Yes,7.0,6.1,Neutral
+338,994,20,Female,Graduate,Other,2.7,YouTube,No,7.8,7.5,Positive
+339,929,18,Male,Graduate,UK,7.5,LinkedIn,Yes,5.4,4.2,Negative
+340,107,24,Male,High School,Other,3.8,LinkedIn,No,7.9,8.8,Positive
+341,218,21,Female,Undergraduate,Other,5.9,Instagram,Yes,4.9,5.6,Negative
+342,57,23,Male,High School,Other,3.4,Instagram,No,8.4,7.3,Positive
+343,576,19,Male,Undergraduate,USA,3.9,Twitter,Yes,6.6,6.9,Neutral
+344,17,19,Male,Undergraduate,Other,7.9,TikTok,Yes,5.4,4.2,Negative
+345,765,24,Male,Graduate,Other,2.1,Instagram,Yes,7.2,7.2,Positive
+346,260,18,Male,Undergraduate,Other,6.3,Snapchat,Yes,4.5,5.2,Negative
+347,189,24,Male,Undergraduate,Other,4.4,LinkedIn,Yes,7.5,6.8,Neutral
+348,500,21,Female,Undergraduate,Australia,3.7,Twitter,No,6.7,6.6,Neutral
+349,495,24,Female,High School,USA,7.4,YouTube,Yes,5.9,4.3,Negative
+350,663,21,Female,Undergraduate,India,4.4,LinkedIn,Yes,6.4,6.4,Neutral
+351,774,23,Male,Undergraduate,Other,2.5,LinkedIn,No,7.1,8.8,Positive
+352,915,19,Female,High School,Germany,6.5,Facebook,No,5.9,5.3,Negative
+353,739,21,Female,High School,Other,3.7,Twitter,No,8.2,7.3,Positive
+354,40,22,Female,Graduate,Australia,7.6,TikTok,Yes,5.2,4.5,Negative
+355,152,18,Male,Graduate,India,6.8,Instagram,Yes,4.6,4.1,Negative
+356,684,23,Male,Graduate,Other,7.5,Instagram,Yes,5.7,4.5,Negative
+357,979,24,Female,High School,Other,7.1,YouTube,Yes,4.7,4.0,Negative
+358,94,24,Male,High School,Canada,6.7,Twitter,Yes,6.0,4.5,Negative
+359,9,19,Male,Undergraduate,Other,3.6,Twitter,Yes,6.9,6.8,Neutral
+360,72,21,Male,High School,Other,3.1,Snapchat,Yes,7.5,8.9,Positive
+361,787,21,Male,Graduate,Other,5.2,TikTok,Yes,6.4,7.0,Neutral
+362,764,18,Female,Undergraduate,Other,4.7,LinkedIn,No,6.2,6.4,Neutral
+363,347,19,Male,High School,Other,2.9,YouTube,No,8.0,7.4,Positive
+364,63,23,Female,Graduate,Other,3.6,Snapchat,No,8.4,8.4,Positive
+365,758,20,Female,High School,USA,5.6,TikTok,No,6.8,6.5,Neutral
+366,737,22,Male,Graduate,Other,5.2,Facebook,Yes,7.2,6.0,Neutral
+367,892,24,Female,Undergraduate,Canada,1.7,YouTube,No,7.1,7.5,Positive
+368,379,19,Male,Graduate,Other,3.7,YouTube,No,7.0,6.7,Neutral
+369,406,22,Male,Undergraduate,Australia,1.5,Instagram,No,8.7,8.6,Positive
+370,878,21,Male,Graduate,India,4.4,Instagram,No,7.3,6.1,Neutral
+371,323,21,Male,Undergraduate,Other,7.4,Instagram,Yes,4.8,4.8,Negative
+372,146,22,Female,High School,Other,4.0,Facebook,Yes,6.0,6.2,Neutral
+373,314,20,Male,Graduate,Other,2.0,Twitter,No,7.7,7.7,Positive
+374,141,20,Male,High School,Other,5.7,LinkedIn,Yes,5.5,6.0,Negative
+375,555,18,Male,Undergraduate,Other,4.5,LinkedIn,No,6.1,6.4,Neutral
+376,751,24,Male,High School,Canada,3.2,TikTok,No,7.5,8.0,Positive
+377,170,20,Female,High School,Other,6.7,Twitter,Yes,5.1,5.7,Negative
+378,343,21,Male,Undergraduate,Other,8.3,Snapchat,Yes,4.7,5.0,Negative
+379,959,18,Female,Undergraduate,Other,3.2,Snapchat,No,7.8,8.5,Positive
+380,853,19,Female,High School,Other,5.9,TikTok,No,6.3,6.8,Neutral
+381,619,21,Male,Undergraduate,Other,5.2,YouTube,Yes,6.6,6.3,Neutral
+382,275,22,Male,Undergraduate,Other,3.5,LinkedIn,No,8.1,7.2,Positive
+383,928,22,Male,High School,USA,8.0,YouTube,Yes,5.2,4.7,Negative
+384,294,21,Female,Graduate,Other,7.3,TikTok,Yes,5.8,5.6,Negative
+385,150,21,Male,Graduate,Other,6.3,YouTube,Yes,5.9,4.5,Negative
+386,300,21,Male,Graduate,Other,8.4,Snapchat,Yes,4.7,5.4,Negative
+387,257,19,Male,High School,USA,2.4,LinkedIn,No,7.2,8.6,Positive
+388,5,23,Female,Graduate,Other,6.4,Instagram,Yes,5.4,5.4,Negative
+389,47,24,Female,High School,Other,4.8,LinkedIn,Yes,6.7,6.4,Neutral
+390,627,23,Female,High School,Other,7.7,Snapchat,Yes,5.3,5.3,Negative
+391,575,21,Male,Undergraduate,Other,6.7,Facebook,Yes,4.6,4.5,Negative
+392,871,20,Female,High School,Other,2.9,Facebook,No,8.4,8.4,Positive
+393,436,19,Female,High School,Other,8.3,LinkedIn,Yes,5.0,4.5,Negative
+394,106,18,Male,Undergraduate,Other,2.5,LinkedIn,No,8.7,8.6,Positive
+395,990,18,Female,Graduate,Other,6.2,Facebook,Yes,5.1,5.2,Negative
+396,301,24,Male,Graduate,Other,2.8,Snapchat,No,8.5,7.6,Positive
+397,917,18,Female,High School,Other,4.8,LinkedIn,Yes,6.8,6.3,Neutral
+398,178,20,Male,High School,India,7.6,Instagram,Yes,5.4,4.1,Negative
+399,386,19,Female,Undergraduate,Other,4.5,Facebook,No,6.2,6.6,Neutral
+400,840,21,Male,High School,Other,2.6,TikTok,No,7.4,8.9,Positive
+401,168,22,Female,Undergraduate,Other,2.3,YouTube,No,8.8,9.0,Positive
+402,843,20,Male,Undergraduate,Other,2.8,Twitter,No,8.2,7.3,Positive
+403,355,19,Male,Graduate,Other,7.0,Instagram,Yes,4.7,5.5,Negative
+404,658,23,Female,Undergraduate,Other,5.6,YouTube,No,6.6,6.5,Neutral
+405,539,21,Male,High School,UK,3.5,Instagram,No,8.5,8.4,Positive
+406,566,18,Female,High School,USA,5.9,Twitter,No,4.5,5.8,Negative
+407,37,19,Male,Graduate,Other,2.4,LinkedIn,No,8.4,7.6,Positive
+408,515,20,Female,Graduate,Other,6.4,Facebook,No,5.5,4.3,Negative
+409,789,21,Female,Graduate,Other,2.7,Twitter,No,7.5,7.9,Positive
+410,92,24,Male,High School,India,8.2,Instagram,Yes,4.8,4.5,Negative
+411,164,22,Male,Undergraduate,Other,1.9,Instagram,No,7.2,8.2,Positive
+412,50,21,Male,High School,Other,5.4,Instagram,Yes,6.6,6.5,Neutral
+413,20,21,Female,Undergraduate,USA,6.1,Snapchat,Yes,5.3,6.0,Negative
+414,85,23,Female,Graduate,Other,7.4,Instagram,No,5.3,5.5,Negative
+415,1000,24,Male,Undergraduate,Germany,7.1,LinkedIn,Yes,5.8,4.2,Negative
+416,941,21,Male,Undergraduate,Australia,5.7,Instagram,Yes,7.5,6.6,Neutral
+417,13,20,Female,High School,Other,1.8,Twitter,No,7.2,7.5,Positive
+418,532,22,Female,Undergraduate,Other,7.9,YouTube,Yes,5.1,4.9,Negative
+419,250,24,Male,Graduate,Other,8.1,Twitter,Yes,6.0,4.8,Negative
+420,889,24,Female,High School,Other,3.6,Instagram,No,6.9,6.5,Neutral
+421,633,21,Male,Graduate,India,7.8,Facebook,Yes,5.5,5.7,Negative
+422,761,22,Female,Undergraduate,Other,7.0,Instagram,Yes,5.9,4.0,Negative
+423,960,22,Female,Graduate,Canada,7.7,TikTok,Yes,5.8,4.2,Negative
+424,695,24,Female,Graduate,Other,5.7,Snapchat,Yes,6.9,6.4,Neutral
+425,134,19,Female,Undergraduate,Other,4.9,LinkedIn,Yes,6.6,6.5,Neutral
+426,231,24,Female,High School,USA,7.6,Instagram,No,5.3,4.9,Negative
+427,731,19,Female,High School,India,8.5,Snapchat,Yes,5.8,4.8,Negative
+428,144,22,Female,High School,India,6.6,TikTok,No,5.3,5.0,Negative
+429,475,20,Female,Graduate,Other,7.5,Snapchat,No,5.9,4.6,Negative
+430,927,24,Female,High School,Other,7.5,YouTube,Yes,4.8,5.4,Negative
+431,863,23,Male,Graduate,Other,8.2,Facebook,Yes,5.7,4.0,Negative
+432,418,20,Female,Graduate,UK,5.3,YouTube,No,7.1,6.6,Neutral
+433,353,22,Female,Undergraduate,Other,4.9,LinkedIn,Yes,7.0,6.7,Neutral
+434,237,21,Female,High School,USA,5.8,Instagram,Yes,5.8,5.1,Negative
+435,137,23,Male,Graduate,Other,6.4,LinkedIn,Yes,5.4,4.3,Negative
+436,477,18,Female,Graduate,Other,3.8,Snapchat,Yes,6.2,6.8,Neutral
+437,592,22,Female,Graduate,USA,3.8,Facebook,Yes,6.9,6.5,Neutral
+438,506,18,Male,Graduate,Australia,4.0,Twitter,Yes,7.4,6.5,Neutral
+439,461,21,Male,Undergraduate,Other,8.0,LinkedIn,Yes,5.5,5.6,Negative
+440,330,23,Female,Undergraduate,Other,8.3,Snapchat,Yes,5.6,5.8,Negative
+441,559,19,Male,High School,USA,5.8,LinkedIn,Yes,5.3,5.0,Negative
+442,922,23,Male,Graduate,Other,6.2,Snapchat,Yes,5.3,5.0,Negative
+443,329,18,Male,Undergraduate,Other,2.3,Snapchat,No,7.5,8.2,Positive
+444,571,19,Female,High School,Other,6.2,YouTube,Yes,5.8,4.3,Negative
+445,883,20,Female,High School,Other,7.0,Instagram,No,4.5,5.9,Negative
+446,766,24,Male,High School,Other,3.8,LinkedIn,No,7.2,8.9,Positive
+447,203,18,Female,High School,Other,3.3,TikTok,No,8.6,8.7,Positive
+448,334,19,Female,High School,USA,1.5,Instagram,No,8.2,8.2,Positive
+449,565,18,Male,Graduate,Other,6.7,YouTube,Yes,5.8,4.5,Negative
+450,182,23,Male,Graduate,India,2.9,YouTube,No,7.7,7.6,Positive
+451,372,24,Female,Undergraduate,Other,3.2,YouTube,Yes,7.7,7.9,Positive
+452,327,21,Female,Graduate,Other,6.0,Twitter,Yes,5.9,4.1,Negative
+453,233,21,Female,Undergraduate,Other,3.2,YouTube,No,7.6,7.6,Positive
+454,479,22,Male,Graduate,Other,2.3,Snapchat,Yes,8.1,7.3,Positive
+455,357,22,Male,Undergraduate,Other,8.1,YouTube,Yes,5.6,5.4,Negative
+456,404,21,Male,Graduate,Other,3.5,Twitter,No,7.5,8.9,Positive
+457,783,21,Male,Graduate,USA,5.8,TikTok,Yes,5.5,5.4,Negative
+458,781,24,Female,Graduate,Other,2.9,Twitter,No,8.0,7.0,Positive
+459,493,22,Male,Undergraduate,Other,6.0,YouTube,Yes,6.7,6.4,Neutral
+460,854,19,Male,Graduate,USA,5.8,YouTube,Yes,5.3,5.8,Negative
+461,108,19,Male,Graduate,Other,4.9,Facebook,No,6.0,6.3,Neutral
+462,415,20,Male,High School,Other,5.6,TikTok,Yes,6.8,6.8,Neutral
+463,176,18,Male,High School,Other,5.6,YouTube,Yes,4.5,5.7,Negative
+464,140,19,Male,Undergraduate,Other,7.5,TikTok,Yes,4.7,4.1,Negative
+465,58,20,Female,High School,Other,8.2,Instagram,Yes,5.8,4.9,Negative
+466,715,18,Female,High School,Other,7.4,YouTube,Yes,5.8,4.7,Negative
+467,159,18,Female,High School,Australia,6.3,LinkedIn,Yes,5.9,5.4,Negative
+468,126,23,Female,High School,Other,2.1,LinkedIn,No,8.1,8.8,Positive
+469,56,19,Male,High School,Australia,5.7,YouTube,Yes,6.0,5.8,Negative
+470,646,21,Male,High School,Canada,7.1,TikTok,Yes,4.5,4.5,Negative
+471,986,23,Male,Graduate,Other,5.6,Snapchat,Yes,5.8,4.0,Negative
+472,579,23,Female,High School,Other,7.5,Instagram,Yes,5.9,5.2,Negative
+473,801,24,Female,Graduate,India,3.0,Snapchat,Yes,7.1,7.2,Positive
+474,135,21,Female,High School,Germany,3.7,YouTube,No,8.7,8.6,Positive
+475,874,21,Male,High School,Other,3.6,TikTok,Yes,8.5,7.1,Positive
+476,562,19,Female,High School,Other,5.4,YouTube,No,6.4,6.6,Neutral
+477,424,23,Male,Undergraduate,Other,2.0,Facebook,No,7.7,7.9,Positive
+478,304,22,Female,Undergraduate,Other,5.8,TikTok,Yes,5.7,4.1,Negative
+479,795,21,Female,Graduate,Other,4.5,Instagram,Yes,6.4,6.7,Neutral
+480,554,24,Male,Graduate,Other,6.3,Snapchat,No,5.3,4.3,Negative
+481,568,23,Female,Undergraduate,Germany,7.9,Instagram,Yes,5.6,5.1,Negative
+482,420,24,Female,High School,Other,6.0,TikTok,Yes,4.9,5.4,Negative
+483,244,19,Male,Graduate,Other,5.0,YouTube,Yes,6.2,6.4,Neutral
+484,534,18,Female,Graduate,UK,6.7,Facebook,Yes,5.8,4.6,Negative
+485,511,23,Male,High School,India,7.2,Twitter,Yes,5.3,6.0,Negative
+486,837,21,Female,Graduate,India,3.8,LinkedIn,No,7.2,7.5,Positive
+487,412,22,Female,High School,Other,4.6,YouTube,Yes,6.4,6.0,Neutral
+488,380,22,Male,Graduate,Other,5.7,Snapchat,No,6.6,6.4,Neutral
+489,920,22,Female,Undergraduate,Other,6.3,YouTube,Yes,5.6,5.0,Negative
+490,521,19,Male,Graduate,Other,7.9,LinkedIn,Yes,5.8,4.1,Negative
+491,291,23,Female,Graduate,Other,5.0,Snapchat,No,6.1,6.6,Neutral
+492,447,21,Female,Graduate,Other,3.5,TikTok,Yes,7.5,9.0,Positive
+493,741,22,Female,Graduate,Other,5.2,LinkedIn,Yes,7.2,6.3,Neutral
+494,485,19,Female,Graduate,Other,2.7,YouTube,No,8.6,7.5,Positive
+495,899,23,Female,Undergraduate,Other,6.5,Twitter,Yes,5.6,4.6,Negative
+496,852,23,Male,Undergraduate,Other,4.1,TikTok,Yes,7.4,6.9,Neutral
+497,387,23,Male,Graduate,Other,2.4,LinkedIn,No,7.1,7.1,Positive
+498,833,22,Male,High School,India,5.1,Twitter,Yes,6.3,6.9,Neutral
+499,399,18,Male,Undergraduate,Other,5.9,Twitter,Yes,6.0,6.5,Neutral
+500,868,19,Female,Undergraduate,Germany,5.7,TikTok,Yes,5.2,4.1,Negative
+501,586,24,Female,Undergraduate,Other,8.2,Twitter,Yes,5.0,4.7,Negative
+502,397,19,Male,Undergraduate,Other,6.9,TikTok,No,5.0,5.6,Negative
+503,322,21,Male,High School,Other,7.6,Twitter,Yes,5.0,4.1,Negative
+504,906,19,Male,Undergraduate,UK,2.0,Snapchat,No,7.5,7.8,Positive
+505,184,18,Male,Graduate,Other,3.9,Facebook,Yes,7.3,8.5,Positive
+506,744,19,Female,High School,Other,4.5,LinkedIn,Yes,6.1,6.3,Neutral
+507,803,20,Male,Graduate,Other,3.5,TikTok,Yes,7.1,8.1,Positive
+508,934,18,Male,Graduate,Other,7.3,Twitter,Yes,5.3,5.0,Negative
+509,227,21,Female,High School,USA,3.7,Facebook,No,7.5,8.3,Positive
+510,648,23,Male,Undergraduate,USA,4.7,YouTube,Yes,6.9,6.2,Neutral
+511,523,18,Male,High School,Other,5.3,YouTube,Yes,6.9,6.4,Neutral
+512,388,20,Male,Graduate,Australia,7.3,Twitter,Yes,5.3,6.0,Negative
+513,629,19,Female,Graduate,India,3.8,LinkedIn,No,7.4,6.9,Neutral
+514,69,22,Female,Graduate,India,8.4,Instagram,No,6.0,5.5,Negative
+515,551,19,Female,Undergraduate,Other,8.3,Twitter,No,4.7,4.6,Negative
+516,309,21,Male,Undergraduate,Other,4.0,Snapchat,No,6.6,6.9,Neutral
+517,256,23,Female,Undergraduate,India,7.6,YouTube,Yes,4.7,4.8,Negative
+518,121,23,Female,High School,Other,5.3,Facebook,Yes,7.3,6.2,Neutral
+519,149,18,Male,High School,Other,5.9,Snapchat,No,6.2,6.1,Neutral
+520,628,22,Female,Undergraduate,Other,4.1,TikTok,No,6.4,6.9,Neutral
+521,390,22,Male,High School,Other,5.6,TikTok,Yes,6.1,6.3,Neutral
+522,908,21,Female,High School,Other,8.4,Facebook,Yes,5.2,5.1,Negative
+523,251,20,Male,Undergraduate,Australia,5.8,Snapchat,Yes,5.8,4.9,Negative
+524,645,24,Female,Graduate,Other,8.2,YouTube,Yes,4.5,5.6,Negative
+525,771,21,Male,Graduate,Other,4.8,Twitter,Yes,6.6,7.0,Neutral
+526,474,21,Female,High School,Germany,7.6,Snapchat,Yes,4.9,5.1,Negative
+527,271,22,Female,High School,Other,3.1,Twitter,No,8.5,7.0,Positive
+528,365,18,Male,Undergraduate,Other,7.5,Instagram,No,5.4,5.5,Negative
+529,509,20,Female,Graduate,Other,3.9,Snapchat,Yes,6.3,6.2,Neutral
+530,317,20,Female,Undergraduate,USA,7.1,LinkedIn,Yes,6.0,4.1,Negative
+531,298,22,Male,Undergraduate,Other,6.3,TikTok,Yes,5.4,6.0,Negative
+532,729,24,Female,Undergraduate,Other,6.2,LinkedIn,Yes,6.0,4.8,Negative
+533,613,21,Female,Graduate,Other,4.9,LinkedIn,Yes,6.8,6.3,Neutral
+534,649,18,Male,Graduate,India,3.0,Instagram,Yes,7.7,8.5,Positive
+535,581,19,Male,Undergraduate,Other,8.0,Twitter,Yes,4.8,4.9,Negative
+536,401,21,Female,Undergraduate,Other,8.2,Facebook,Yes,5.7,5.0,Negative
+537,967,18,Female,Undergraduate,Other,6.0,TikTok,Yes,5.5,5.0,Negative
+538,252,19,Female,Undergraduate,Other,4.8,YouTube,No,6.9,6.9,Neutral
+539,951,24,Female,Graduate,Other,5.3,Instagram,No,6.4,6.8,Neutral
+540,556,22,Female,Undergraduate,Other,4.5,Instagram,Yes,6.6,6.8,Neutral
+541,616,23,Female,Undergraduate,India,1.7,Twitter,No,7.0,8.9,Positive
+542,601,18,Male,Graduate,Germany,6.1,YouTube,Yes,4.6,5.1,Negative
+543,217,18,Male,Graduate,Canada,1.9,Twitter,No,7.3,8.9,Positive
+544,700,21,Male,Undergraduate,Other,7.7,Instagram,No,5.8,5.1,Negative
+545,513,21,Female,Undergraduate,Other,6.9,Instagram,Yes,5.2,5.9,Negative
+546,448,24,Male,Graduate,Other,5.9,Twitter,Yes,5.9,4.4,Negative
+547,598,20,Male,Graduate,Australia,2.4,YouTube,No,8.7,7.2,Positive
+548,346,18,Male,High School,Other,6.5,LinkedIn,Yes,5.0,5.0,Negative
+549,202,20,Male,Graduate,Other,2.6,LinkedIn,Yes,8.8,8.5,Positive
+550,525,20,Male,Graduate,Other,6.9,TikTok,Yes,5.3,5.1,Negative
+551,165,19,Female,Graduate,Germany,5.4,Snapchat,Yes,7.3,6.3,Neutral
+552,18,21,Male,Graduate,Australia,4.7,Instagram,Yes,7.4,6.6,Neutral
+553,992,21,Male,High School,Other,2.9,Facebook,Yes,8.7,8.9,Positive
+554,480,21,Male,High School,Other,1.7,Instagram,No,8.1,7.8,Positive
+555,80,23,Female,High School,Other,6.2,TikTok,Yes,6.0,4.3,Negative
+556,216,23,Male,Graduate,Other,5.6,TikTok,Yes,5.5,4.2,Negative
+557,768,19,Female,Graduate,Other,4.5,TikTok,Yes,6.5,6.8,Neutral
+558,810,24,Female,Graduate,Other,8.0,Snapchat,No,5.6,6.0,Negative
+559,210,21,Male,High School,Australia,3.5,Twitter,Yes,7.4,6.7,Neutral
+560,306,22,Male,Undergraduate,Canada,4.8,Twitter,No,6.9,6.1,Neutral
+561,796,24,Female,Undergraduate,Other,2.3,YouTube,No,8.8,8.5,Positive
+562,316,22,Male,Graduate,Other,8.0,LinkedIn,Yes,4.5,5.4,Negative
+563,10,22,Male,Graduate,Other,6.6,Snapchat,Yes,5.2,5.2,Negative
+564,846,22,Male,Graduate,Other,1.6,TikTok,Yes,8.2,8.6,Positive
+565,624,22,Female,Graduate,Canada,6.8,Instagram,Yes,5.4,4.4,Negative
+566,937,19,Male,Graduate,UK,1.8,TikTok,No,7.6,8.3,Positive
+567,417,20,Female,Undergraduate,Other,3.9,TikTok,No,8.8,8.5,Positive
+568,268,24,Male,High School,Other,6.7,Snapchat,No,5.4,5.4,Negative
+569,825,23,Male,Undergraduate,Other,7.8,Twitter,Yes,5.7,5.9,Negative
+570,747,20,Female,Graduate,Other,5.0,TikTok,Yes,7.4,6.7,Neutral
+571,83,18,Female,Undergraduate,Other,7.6,Facebook,No,4.5,5.9,Negative
+572,947,21,Female,Undergraduate,Other,1.7,Instagram,No,8.7,7.4,Positive
+573,794,22,Female,High School,Other,5.8,LinkedIn,No,6.7,6.5,Neutral
+574,472,21,Male,High School,India,6.4,Snapchat,No,5.5,5.9,Negative
+575,341,22,Female,Undergraduate,Other,2.5,Snapchat,No,8.0,8.6,Positive
+576,491,24,Male,Graduate,Germany,5.2,YouTube,Yes,6.5,6.4,Neutral
+577,563,23,Male,Undergraduate,Other,5.2,TikTok,Yes,6.8,6.9,Neutral
+578,829,20,Female,Graduate,Germany,6.8,TikTok,Yes,5.1,4.9,Negative
+579,360,22,Female,Undergraduate,Other,7.1,LinkedIn,Yes,6.0,4.1,Negative
+580,282,21,Female,High School,Canada,4.7,Facebook,No,7.1,6.5,Neutral
+581,540,19,Male,Undergraduate,Canada,7.7,Facebook,Yes,5.4,4.4,Negative
+582,580,21,Female,High School,Other,2.6,LinkedIn,No,8.9,8.3,Positive
+583,625,19,Female,Undergraduate,Other,6.2,TikTok,Yes,5.0,4.8,Negative
+584,946,22,Male,Undergraduate,Australia,5.7,Snapchat,Yes,7.4,6.9,Neutral
+585,615,20,Female,Graduate,USA,2.9,Twitter,No,7.3,7.1,Positive
+586,798,19,Female,High School,Other,4.2,Facebook,Yes,6.9,6.7,Neutral
+587,54,21,Male,Graduate,Canada,3.8,YouTube,Yes,9.0,8.5,Positive
+588,222,23,Female,Graduate,India,3.6,Instagram,No,7.6,7.9,Positive
+589,952,24,Female,Undergraduate,Other,2.1,Instagram,No,8.0,8.7,Positive
+590,875,23,Female,High School,Other,4.7,Twitter,No,7.3,6.0,Neutral
+591,687,24,Male,High School,Other,7.7,LinkedIn,Yes,5.8,4.4,Negative
+592,754,23,Female,High School,Other,7.2,Facebook,No,5.6,4.6,Negative
+593,226,23,Male,Graduate,India,8.4,Twitter,No,5.6,5.7,Negative
+594,655,22,Female,Graduate,India,4.8,Instagram,No,7.0,6.3,Neutral
+595,181,21,Female,Graduate,India,2.6,TikTok,Yes,8.7,7.5,Positive
+596,59,20,Male,Undergraduate,Other,8.1,Twitter,Yes,4.6,4.7,Negative
+597,366,19,Male,High School,Other,6.3,TikTok,Yes,5.4,4.9,Negative
+598,171,20,Male,Graduate,Other,7.6,LinkedIn,Yes,4.6,5.0,Negative
+599,582,20,Female,High School,Other,6.1,YouTube,Yes,5.1,4.1,Negative
+600,34,24,Female,Graduate,Other,3.3,Facebook,No,7.2,7.3,Positive
+601,99,23,Female,Undergraduate,Other,6.9,TikTok,Yes,5.9,4.6,Negative
+602,376,20,Male,High School,Other,2.9,YouTube,No,7.6,7.6,Positive
+603,689,24,Male,High School,Other,5.6,TikTok,Yes,5.6,5.3,Negative
+604,132,19,Male,High School,Other,4.3,YouTube,Yes,6.4,6.4,Neutral
+605,981,21,Male,High School,Other,6.8,Twitter,Yes,4.6,4.0,Negative
+606,89,23,Female,Undergraduate,Other,5.4,Instagram,No,6.6,6.3,Neutral
+607,995,19,Male,Graduate,Other,8.1,YouTube,No,4.5,5.8,Negative
+608,187,22,Female,Undergraduate,Other,7.3,TikTok,Yes,4.8,5.7,Negative
+609,792,24,Male,Graduate,Other,3.7,LinkedIn,No,8.5,8.0,Positive
+610,823,18,Male,High School,India,3.7,LinkedIn,Yes,8.6,7.4,Positive
+611,454,24,Male,Undergraduate,Canada,6.3,Facebook,Yes,5.6,4.5,Negative
+612,378,22,Male,High School,Other,5.6,Instagram,Yes,5.8,5.2,Negative
+613,113,24,Female,High School,Other,3.7,YouTube,Yes,7.4,6.7,Neutral
+614,318,21,Male,Graduate,Germany,7.2,LinkedIn,Yes,5.1,4.3,Negative
+615,903,18,Male,Undergraduate,Other,7.0,YouTube,No,5.2,4.9,Negative
+616,636,24,Female,Undergraduate,Germany,5.5,Twitter,Yes,4.6,4.8,Negative
+617,573,19,Female,High School,Other,5.4,Facebook,No,6.7,6.6,Neutral
+618,681,18,Male,Undergraduate,Other,2.3,TikTok,No,8.1,7.1,Positive
+619,138,18,Male,High School,Other,5.9,Facebook,No,5.1,4.1,Negative
+620,830,19,Male,High School,Other,5.3,Facebook,Yes,6.8,6.4,Neutral
+621,962,20,Male,Graduate,Other,2.0,LinkedIn,No,8.2,7.7,Positive
+622,693,24,Male,Undergraduate,Other,1.6,Snapchat,No,8.9,7.4,Positive
+623,253,21,Female,High School,Australia,5.7,LinkedIn,Yes,6.8,6.6,Neutral
+624,921,23,Female,High School,Germany,6.6,Instagram,No,4.6,6.0,Negative
+625,720,22,Male,High School,Other,6.6,LinkedIn,Yes,4.8,4.7,Negative
+626,342,20,Female,Undergraduate,Other,6.9,Instagram,Yes,4.5,4.4,Negative
+627,813,18,Male,High School,Other,3.7,LinkedIn,Yes,7.9,8.2,Positive
+628,446,23,Male,Undergraduate,USA,2.3,LinkedIn,No,7.5,7.4,Positive
+629,517,24,Female,Undergraduate,Other,6.7,Snapchat,No,4.9,4.2,Negative
+630,486,20,Female,Graduate,Other,6.3,LinkedIn,Yes,5.7,5.3,Negative
+631,258,21,Female,Undergraduate,India,4.2,TikTok,No,6.1,6.5,Neutral
+632,204,21,Female,High School,Other,2.3,Twitter,Yes,7.0,8.4,Positive
+633,393,23,Female,Undergraduate,Australia,2.2,Instagram,No,8.6,7.7,Positive
+634,704,23,Male,Graduate,Other,3.6,TikTok,No,8.6,7.9,Positive
+635,980,19,Male,Graduate,Other,3.3,Instagram,No,8.2,7.3,Positive
+636,612,19,Male,High School,Other,6.5,TikTok,Yes,5.0,4.2,Negative
+637,872,18,Male,Undergraduate,Other,7.4,Twitter,Yes,4.9,4.3,Negative
+638,635,23,Female,Graduate,Other,4.7,Twitter,No,7.3,6.3,Neutral
+639,948,24,Female,Undergraduate,Other,3.8,Facebook,No,6.8,6.9,Neutral
+640,414,23,Female,Undergraduate,Germany,6.1,Snapchat,Yes,5.3,5.7,Negative
+641,717,18,Male,High School,Canada,6.1,Instagram,Yes,5.6,4.6,Negative
+642,881,18,Female,Undergraduate,Other,7.7,Facebook,No,5.4,4.0,Negative
+643,39,18,Male,High School,Other,5.0,Snapchat,Yes,6.5,6.8,Neutral
+644,597,20,Female,Graduate,Other,5.9,YouTube,Yes,5.0,5.6,Negative
+645,373,18,Female,Undergraduate,Other,8.0,Twitter,Yes,5.4,5.7,Negative
+646,407,20,Male,Graduate,Germany,4.4,YouTube,No,6.1,6.5,Neutral
+647,274,20,Male,High School,India,7.5,LinkedIn,No,5.2,5.2,Negative
+648,112,22,Male,Graduate,India,5.5,Twitter,Yes,7.1,7.0,Neutral
+649,969,22,Male,Undergraduate,Other,6.0,Instagram,Yes,5.8,5.5,Negative
+650,891,21,Male,Undergraduate,Canada,2.1,Twitter,No,8.8,7.0,Positive
+651,585,22,Male,Undergraduate,Other,4.1,Facebook,No,6.7,6.3,Neutral
+652,167,18,Female,Graduate,Other,5.6,Twitter,Yes,5.6,4.4,Negative
+653,66,23,Male,Undergraduate,India,1.8,Instagram,No,7.8,7.0,Positive
+654,19,22,Male,Graduate,Other,4.7,Facebook,Yes,6.6,6.9,Neutral
+655,278,23,Male,Undergraduate,UK,3.9,Twitter,No,7.3,7.0,Positive
+656,622,22,Female,Undergraduate,Other,6.6,YouTube,Yes,5.0,4.1,Negative
+657,465,21,Male,High School,Other,5.9,Facebook,Yes,4.6,5.2,Negative
+658,697,24,Female,High School,Other,3.8,Facebook,Yes,7.5,8.8,Positive
+659,427,18,Female,High School,USA,7.2,YouTube,Yes,5.5,5.8,Negative
+660,707,24,Female,Graduate,Other,7.5,YouTube,No,4.9,4.9,Negative
+661,526,18,Male,High School,Other,1.6,Snapchat,No,8.4,7.7,Positive
+662,245,22,Male,High School,UK,8.1,Snapchat,Yes,5.4,5.1,Negative
+663,228,18,Male,Undergraduate,Other,7.1,Instagram,Yes,5.9,4.8,Negative
+664,313,23,Male,High School,India,2.7,Instagram,No,8.8,8.4,Positive
+665,850,24,Male,Graduate,Other,5.8,Snapchat,Yes,4.8,4.9,Negative
+666,455,21,Male,High School,USA,6.8,Facebook,Yes,5.7,5.6,Negative
+667,668,24,Male,Undergraduate,Other,7.4,Twitter,Yes,5.3,4.1,Negative
+668,584,22,Female,Undergraduate,Canada,4.1,YouTube,Yes,7.2,6.3,Neutral
+669,345,22,Male,Undergraduate,Other,6.3,Snapchat,Yes,5.6,4.2,Negative
+670,398,24,Male,Graduate,Other,7.5,Instagram,Yes,5.7,5.7,Negative
+671,332,18,Female,Undergraduate,Other,8.0,TikTok,Yes,4.8,5.3,Negative
+672,254,19,Male,Graduate,India,5.9,YouTube,No,6.0,7.0,Neutral
+673,701,24,Male,Graduate,USA,4.4,TikTok,No,6.3,6.2,Neutral
+674,896,24,Male,High School,Other,7.0,YouTube,Yes,5.6,5.7,Negative
+675,344,21,Female,Graduate,Other,8.0,Twitter,No,5.2,5.6,Negative
+676,331,21,Male,High School,Canada,2.5,Instagram,No,7.0,8.2,Positive
+677,949,19,Female,Graduate,Australia,6.2,Facebook,Yes,5.2,5.9,Negative
+678,262,21,Female,High School,Other,7.4,LinkedIn,Yes,4.6,5.4,Negative
+679,755,20,Female,High School,USA,4.6,YouTube,No,6.1,6.7,Neutral
+680,879,18,Male,Graduate,Other,6.3,Facebook,Yes,4.8,5.0,Negative
+681,77,24,Female,Undergraduate,Germany,3.2,TikTok,No,7.9,7.4,Positive
+682,68,19,Female,Graduate,Other,5.4,LinkedIn,No,7.1,6.5,Neutral
+683,807,24,Male,Undergraduate,Other,2.5,LinkedIn,No,7.9,8.8,Positive
+684,74,21,Female,Graduate,Other,2.0,LinkedIn,No,8.7,8.4,Positive
+685,326,23,Female,Undergraduate,Other,2.8,Twitter,No,8.5,8.3,Positive
+686,817,22,Female,High School,Other,5.2,TikTok,Yes,6.3,6.8,Neutral
+687,97,21,Male,Graduate,Other,5.2,YouTube,No,6.7,6.8,Neutral
+688,560,21,Female,High School,Other,8.1,YouTube,Yes,5.6,4.5,Negative
+689,907,18,Male,Graduate,Other,2.8,Instagram,No,7.3,8.2,Positive
+690,292,19,Male,High School,Other,5.9,LinkedIn,No,7.4,6.5,Neutral
+691,626,22,Male,High School,Other,1.6,TikTok,No,7.7,7.8,Positive
+692,265,18,Female,High School,Other,7.6,Snapchat,Yes,5.4,5.8,Negative
+693,529,18,Female,High School,USA,1.9,YouTube,No,7.9,7.2,Positive
+694,507,18,Female,High School,Other,2.9,Snapchat,No,8.2,7.4,Positive
+695,93,18,Female,Undergraduate,USA,2.1,Instagram,No,8.7,7.9,Positive
+696,42,18,Male,High School,Other,5.8,LinkedIn,Yes,5.9,5.5,Negative
+697,816,18,Female,High School,UK,3.6,Twitter,Yes,7.1,7.0,Neutral
+698,87,18,Male,Graduate,USA,3.9,YouTube,Yes,6.0,6.7,Neutral
+699,726,20,Male,Undergraduate,Other,8.1,LinkedIn,No,5.9,5.9,Negative
+700,637,20,Male,High School,Other,8.2,Twitter,Yes,5.2,5.4,Negative
+701,710,23,Male,Undergraduate,Canada,6.0,Snapchat,Yes,6.5,6.1,Neutral
+702,75,19,Female,Graduate,Other,6.1,Facebook,Yes,4.6,4.3,Negative
+703,354,22,Female,High School,Other,7.2,TikTok,Yes,4.5,5.9,Negative
+704,340,21,Female,Graduate,Other,2.5,Facebook,No,8.7,8.3,Positive
+705,145,19,Male,Undergraduate,UK,3.8,Snapchat,Yes,6.6,6.8,Neutral
+706,528,22,Male,Undergraduate,USA,5.5,YouTube,Yes,5.2,4.6,Negative
+707,49,20,Male,Graduate,India,5.6,Snapchat,Yes,5.8,5.1,Negative
+708,443,22,Female,Undergraduate,Other,4.5,Snapchat,Yes,6.7,6.9,Neutral
+709,578,20,Male,High School,Other,2.8,LinkedIn,No,8.5,8.7,Positive
+710,901,20,Female,Undergraduate,Other,5.5,LinkedIn,No,6.5,6.8,Neutral
+711,785,18,Female,Undergraduate,Other,6.3,LinkedIn,No,5.1,4.2,Negative
+712,175,22,Male,High School,Other,4.0,YouTube,No,8.5,8.5,Positive
+713,638,22,Female,High School,UK,5.1,Facebook,Yes,7.1,6.1,Neutral
+714,516,20,Female,Undergraduate,Other,4.9,Twitter,No,6.0,7.0,Neutral
+715,180,24,Female,Undergraduate,Australia,2.2,LinkedIn,No,7.1,7.1,Positive
+716,324,23,Female,High School,Other,4.0,Instagram,Yes,7.1,8.0,Positive
+717,476,21,Female,High School,Other,5.1,LinkedIn,No,6.9,6.0,Neutral
+718,86,22,Male,High School,Other,3.7,YouTube,No,7.4,9.0,Positive
+719,876,19,Male,High School,Other,4.4,TikTok,No,7.0,6.2,Neutral
+720,805,20,Male,Undergraduate,USA,7.7,TikTok,Yes,5.6,5.3,Negative
+721,136,19,Male,Undergraduate,USA,6.0,LinkedIn,Yes,5.5,4.7,Negative
+722,806,22,Female,Graduate,Other,7.0,Instagram,Yes,5.8,4.3,Negative
+723,955,19,Female,Undergraduate,Other,5.2,Twitter,No,6.8,6.2,Neutral
+724,966,18,Male,High School,Other,6.5,Snapchat,No,5.4,4.1,Negative
+725,319,20,Female,Graduate,Other,3.2,TikTok,No,8.6,7.5,Positive
+726,749,23,Female,Graduate,Other,4.3,TikTok,No,6.1,6.3,Neutral
+727,32,22,Male,Undergraduate,Australia,6.2,YouTube,No,5.5,4.8,Negative
+728,569,20,Female,Graduate,USA,6.4,Facebook,Yes,5.5,5.7,Negative
+729,25,24,Male,Graduate,India,8.1,LinkedIn,Yes,5.1,5.1,Negative
+730,595,21,Male,Undergraduate,Other,5.2,Facebook,No,7.3,6.6,Neutral
+731,844,22,Male,Undergraduate,Other,6.9,Snapchat,Yes,4.6,5.2,Negative
+732,588,22,Male,Undergraduate,Other,2.6,YouTube,No,7.7,8.9,Positive
+733,760,22,Female,Graduate,Other,1.6,LinkedIn,Yes,7.1,7.4,Positive
+734,974,21,Male,High School,Other,3.8,Snapchat,No,6.7,6.8,Neutral
+735,35,22,Female,Undergraduate,Other,7.4,TikTok,Yes,5.2,5.1,Negative
+736,607,20,Female,Undergraduate,Other,6.4,TikTok,No,5.8,4.1,Negative
+737,229,19,Male,Undergraduate,USA,5.1,Twitter,No,7.3,6.6,Neutral
+738,62,18,Male,Graduate,UK,6.3,Snapchat,Yes,5.8,5.6,Negative
+739,545,23,Female,Graduate,UK,5.7,Snapchat,Yes,5.5,4.5,Negative
+740,508,24,Female,Graduate,Other,7.3,YouTube,Yes,5.6,5.0,Negative
+741,499,19,Female,Graduate,Other,4.4,LinkedIn,No,6.9,6.5,Neutral
+742,26,19,Male,Undergraduate,Other,6.5,LinkedIn,Yes,5.4,5.8,Negative
+743,114,23,Male,High School,Other,3.8,YouTube,No,6.7,6.3,Neutral
+744,192,24,Male,Graduate,Other,4.8,YouTube,No,6.7,6.1,Neutral
+745,449,18,Female,Undergraduate,Other,2.5,LinkedIn,No,7.3,7.3,Positive
+746,657,18,Female,Graduate,Other,2.8,Twitter,No,8.6,8.0,Positive
+747,263,21,Male,Graduate,Australia,7.2,TikTok,Yes,4.7,5.8,Negative
+748,12,19,Female,Graduate,UK,8.4,Snapchat,Yes,5.0,4.5,Negative
+749,522,20,Female,High School,USA,2.5,Facebook,Yes,8.0,9.0,Positive
+750,82,19,Male,High School,Other,8.4,Snapchat,Yes,4.8,5.4,Negative
+751,893,21,Male,High School,India,2.5,Snapchat,No,7.4,8.0,Positive
+752,984,22,Female,High School,Germany,6.6,Snapchat,Yes,4.7,5.4,Negative
+753,473,19,Female,Undergraduate,Other,3.7,LinkedIn,No,6.1,6.6,Neutral
+754,818,22,Female,Undergraduate,Other,2.9,Facebook,No,7.0,7.2,Positive
+755,490,23,Male,Undergraduate,Other,3.3,Instagram,No,8.8,9.0,Positive
+756,973,24,Male,Graduate,Other,7.4,Twitter,Yes,5.6,5.1,Negative
+757,799,22,Female,Undergraduate,Australia,3.0,YouTube,No,8.3,7.8,Positive
+758,71,22,Male,Undergraduate,Other,6.8,Facebook,Yes,5.2,4.3,Negative
+759,456,23,Female,Graduate,India,2.6,Facebook,Yes,7.7,8.7,Positive
+760,125,22,Male,Undergraduate,Other,6.7,Facebook,Yes,5.1,4.7,Negative
+761,821,23,Female,High School,Other,6.7,Instagram,Yes,5.8,5.5,Negative
+762,162,21,Male,Undergraduate,Canada,3.6,YouTube,Yes,6.2,6.1,Neutral
+763,308,23,Male,High School,Australia,3.4,YouTube,No,8.7,7.8,Positive
+764,361,20,Male,Undergraduate,Other,6.8,YouTube,Yes,6.0,5.1,Negative
+765,910,18,Male,Undergraduate,Other,2.4,Twitter,Yes,7.3,8.4,Positive
+766,148,18,Male,High School,Other,6.0,Snapchat,Yes,5.0,5.5,Negative
+767,939,23,Female,Graduate,Other,7.4,Instagram,Yes,4.6,4.3,Negative
+768,930,23,Female,Undergraduate,Other,4.5,Twitter,Yes,6.9,6.1,Neutral
+769,714,23,Male,Graduate,Other,6.6,TikTok,No,5.6,5.0,Negative
+770,234,19,Male,High School,India,3.6,Facebook,No,8.8,7.9,Positive
+771,21,20,Male,Graduate,Other,2.0,LinkedIn,No,7.6,7.6,Positive
+772,492,21,Female,Undergraduate,India,3.9,Facebook,No,7.8,7.1,Positive
+773,650,20,Male,High School,Other,5.5,Instagram,No,6.7,6.8,Neutral
+774,993,18,Male,High School,Other,6.7,Instagram,No,4.8,5.8,Negative
+775,543,21,Male,Undergraduate,Other,8.2,Snapchat,No,4.9,5.6,Negative
+776,200,21,Female,High School,Other,5.8,TikTok,Yes,5.6,6.0,Negative
+777,968,18,Female,High School,Other,5.9,Snapchat,Yes,4.6,5.6,Negative
+778,128,18,Male,Undergraduate,USA,7.2,Instagram,Yes,5.9,4.4,Negative
+779,236,24,Male,Graduate,Other,6.5,Instagram,No,5.3,4.8,Negative
+780,822,19,Female,Undergraduate,USA,2.9,LinkedIn,No,8.9,7.4,Positive
+781,740,24,Male,Undergraduate,Other,6.3,TikTok,Yes,5.7,5.6,Negative
+782,653,18,Male,High School,Australia,4.4,Twitter,Yes,6.1,6.5,Neutral
+783,999,21,Female,Undergraduate,Other,7.1,TikTok,Yes,5.5,4.8,Negative
+784,772,20,Female,High School,UK,3.8,TikTok,No,7.2,8.1,Positive
+785,590,22,Female,Undergraduate,Other,7.9,Instagram,Yes,5.4,4.7,Negative
+786,505,19,Female,High School,Other,5.6,LinkedIn,Yes,6.3,6.4,Neutral
+787,642,20,Female,High School,Other,6.3,YouTube,Yes,5.2,4.6,Negative
+788,88,21,Male,Undergraduate,Other,3.2,TikTok,No,7.1,7.1,Positive
+789,811,20,Male,Undergraduate,Other,2.0,Snapchat,Yes,7.1,9.0,Positive
+790,276,23,Male,Undergraduate,Australia,7.6,Snapchat,Yes,5.9,4.1,Negative
+791,898,23,Female,Graduate,Other,7.4,YouTube,Yes,5.7,4.2,Negative
+792,279,21,Male,Undergraduate,Other,5.6,YouTube,Yes,4.9,5.5,Negative
+793,804,19,Female,High School,Other,4.6,LinkedIn,Yes,7.2,6.5,Neutral
+794,154,19,Female,Graduate,USA,6.1,Facebook,Yes,4.8,4.2,Negative
+795,273,20,Female,Undergraduate,Other,4.2,Snapchat,No,6.2,6.7,Neutral
+796,832,22,Female,Undergraduate,Other,3.7,LinkedIn,No,6.2,6.9,Neutral
+797,651,23,Male,Undergraduate,Other,6.1,LinkedIn,No,5.6,4.5,Negative
+798,466,19,Female,Graduate,USA,6.1,TikTok,Yes,5.5,5.6,Negative
+799,849,20,Male,High School,USA,2.7,LinkedIn,No,7.6,8.9,Positive
+800,665,20,Male,Undergraduate,Other,6.0,Snapchat,No,5.8,4.9,Negative
+801,212,23,Male,Graduate,Other,6.4,TikTok,Yes,5.4,4.6,Negative
+802,498,21,Male,Graduate,UK,5.7,YouTube,Yes,5.3,5.8,Negative
+803,249,20,Male,High School,Other,7.0,Instagram,Yes,5.3,5.1,Negative
+804,196,23,Female,Graduate,Other,7.7,Facebook,Yes,5.7,4.6,Negative
+805,435,19,Male,Graduate,Other,6.3,TikTok,Yes,4.8,4.0,Negative
+806,336,20,Female,Undergraduate,Other,5.7,Twitter,Yes,5.2,5.5,Negative
+807,482,18,Male,Undergraduate,Other,8.2,LinkedIn,Yes,5.2,4.6,Negative
+808,194,19,Female,Undergraduate,Other,6.4,Twitter,Yes,5.5,4.4,Negative
+809,690,22,Male,High School,India,6.6,TikTok,Yes,4.7,4.3,Negative
+810,514,18,Female,Undergraduate,Other,6.0,LinkedIn,Yes,4.6,5.4,Negative
+811,779,21,Female,High School,Germany,5.9,LinkedIn,Yes,5.1,5.9,Negative
+812,716,23,Female,Undergraduate,Australia,7.4,LinkedIn,No,5.1,4.3,Negative
+813,661,19,Male,Graduate,Other,5.8,Snapchat,Yes,5.6,4.5,Negative
+814,470,21,Female,High School,Other,5.8,Instagram,Yes,6.0,4.4,Negative
+815,553,21,Male,High School,Other,1.8,LinkedIn,No,9.0,8.2,Positive
+816,877,18,Male,Graduate,Other,6.5,Snapchat,No,5.4,4.1,Negative
+817,797,23,Male,Undergraduate,Other,3.8,Instagram,Yes,6.5,6.6,Neutral
+818,264,18,Male,High School,Other,8.0,TikTok,Yes,5.6,4.5,Negative
+819,835,19,Male,Undergraduate,India,7.7,Twitter,Yes,5.5,4.7,Negative
+820,61,19,Male,Undergraduate,Other,8.1,Snapchat,Yes,5.2,5.0,Negative
+821,675,22,Male,Undergraduate,Other,6.2,TikTok,No,5.2,5.8,Negative
+822,191,18,Female,Undergraduate,Other,4.9,Facebook,No,7.1,6.6,Neutral
+823,269,23,Male,High School,Other,3.9,YouTube,No,8.5,8.9,Positive
+824,394,21,Male,Undergraduate,Other,6.6,Twitter,No,5.0,6.0,Negative
+825,320,22,Male,High School,Other,6.2,Instagram,No,4.7,4.4,Negative
+826,924,24,Male,Graduate,UK,2.4,Facebook,No,7.5,7.1,Positive
+827,544,19,Male,Undergraduate,Other,3.6,Instagram,Yes,8.7,8.5,Positive
+828,8,18,Male,High School,Other,2.8,Instagram,Yes,8.8,8.6,Positive
+829,411,23,Male,High School,Other,1.6,YouTube,No,7.1,8.1,Positive
+830,91,22,Male,High School,USA,7.3,Facebook,Yes,5.9,4.4,Negative
+831,221,18,Female,High School,Canada,6.8,YouTube,Yes,5.2,5.2,Negative
+832,197,22,Male,Undergraduate,Other,7.7,Facebook,Yes,5.0,6.0,Negative
+833,912,23,Female,Graduate,Germany,5.5,LinkedIn,No,7.3,6.9,Neutral
+834,438,22,Male,High School,Other,6.2,TikTok,No,5.5,5.9,Negative
+835,885,24,Female,Graduate,Other,4.6,LinkedIn,Yes,6.8,6.4,Neutral
+836,589,20,Male,Graduate,Other,7.2,Facebook,Yes,5.6,5.6,Negative
+837,362,24,Male,Graduate,Other,3.3,TikTok,Yes,7.7,7.7,Positive
+838,297,23,Male,Graduate,Other,5.4,YouTube,Yes,6.6,6.4,Neutral
+839,501,23,Female,Undergraduate,Other,3.2,TikTok,No,7.6,9.0,Positive
+840,841,18,Female,Graduate,Other,3.7,Snapchat,No,7.9,7.3,Positive
+841,954,19,Female,High School,Other,6.3,Snapchat,Yes,5.7,5.4,Negative
+842,989,21,Female,Undergraduate,Australia,7.5,YouTube,Yes,5.0,4.8,Negative
+843,775,23,Female,Graduate,Other,6.0,Facebook,Yes,6.0,5.7,Negative
+844,299,20,Male,High School,India,8.2,TikTok,No,5.8,5.9,Negative
+845,122,18,Female,High School,Other,6.1,YouTube,Yes,5.5,4.5,Negative
+846,763,19,Female,Graduate,Other,8.2,Instagram,Yes,4.5,5.8,Negative
+847,259,24,Male,Graduate,Other,5.3,LinkedIn,No,7.0,6.2,Neutral
+848,857,22,Male,Undergraduate,Other,5.8,YouTube,Yes,7.2,6.0,Neutral
+849,115,22,Female,Undergraduate,USA,7.2,YouTube,Yes,4.6,5.4,Negative
+850,734,23,Male,Undergraduate,UK,4.0,Snapchat,No,7.2,6.2,Neutral
+851,293,20,Female,Undergraduate,Other,3.3,LinkedIn,No,7.5,8.3,Positive
+852,938,22,Male,High School,India,6.1,Snapchat,Yes,4.5,5.8,Negative
+853,211,18,Female,High School,India,6.8,Facebook,No,4.8,4.2,Negative
+854,410,24,Male,Undergraduate,Other,3.4,Snapchat,No,7.1,8.3,Positive
+855,541,24,Female,High School,Other,7.7,Instagram,Yes,4.8,4.8,Negative
+856,670,23,Female,High School,Other,7.6,Instagram,Yes,4.7,5.6,Negative
+857,510,24,Female,Graduate,India,4.7,Snapchat,No,6.6,6.8,Neutral
+858,978,20,Male,Graduate,Other,4.9,Facebook,Yes,7.4,6.1,Neutral
+859,133,23,Male,Undergraduate,Other,8.0,LinkedIn,Yes,4.9,5.9,Negative
+860,812,24,Male,Graduate,Other,7.2,YouTube,No,5.9,5.9,Negative
+861,605,22,Female,High School,USA,1.7,LinkedIn,No,7.9,8.3,Positive
+862,640,24,Female,High School,Other,4.6,TikTok,No,6.8,6.5,Neutral
+863,836,18,Male,High School,Australia,4.4,Facebook,Yes,6.5,6.5,Neutral
+864,423,24,Female,High School,Other,3.7,TikTok,No,8.8,8.8,Positive
+865,945,18,Female,High School,Other,1.8,YouTube,No,7.9,8.0,Positive
+866,536,23,Female,High School,USA,7.7,YouTube,No,4.9,5.8,Negative
+867,733,18,Male,Graduate,USA,4.5,Facebook,Yes,7.2,6.5,Neutral
+868,484,22,Male,High School,Australia,8.1,Facebook,Yes,5.2,5.5,Negative
+869,711,23,Male,Undergraduate,Other,3.5,YouTube,No,7.8,7.2,Positive
+870,190,21,Female,Undergraduate,Canada,3.4,Instagram,No,7.0,7.3,Positive
+871,762,20,Male,High School,Other,4.0,TikTok,Yes,7.1,7.3,Positive
+872,683,24,Male,Graduate,Other,3.8,TikTok,Yes,6.0,6.1,Neutral
+873,478,23,Male,Graduate,India,3.8,Twitter,Yes,6.6,6.7,Neutral
+874,942,18,Male,Undergraduate,Other,5.6,Twitter,No,6.9,6.0,Neutral
+875,860,23,Female,Undergraduate,Australia,4.3,Instagram,No,6.4,6.5,Neutral
+876,95,22,Female,Undergraduate,UK,4.1,Snapchat,No,6.1,6.2,Neutral
+877,450,21,Female,Undergraduate,India,2.5,YouTube,No,7.2,7.0,Positive
+878,208,23,Male,High School,India,4.5,LinkedIn,Yes,6.2,6.4,Neutral
+879,255,22,Female,High School,Other,7.7,Facebook,No,5.8,5.5,Negative
+880,944,24,Male,Graduate,USA,5.2,Facebook,Yes,7.3,6.1,Neutral
+881,643,22,Female,High School,Australia,8.0,Facebook,Yes,5.1,4.9,Negative
+882,550,23,Male,Undergraduate,Other,6.9,Snapchat,Yes,5.7,5.7,Negative
+883,367,20,Male,High School,Canada,4.3,LinkedIn,No,6.6,6.7,Neutral
+884,463,20,Male,High School,Other,3.5,YouTube,No,8.3,8.2,Positive
+885,666,21,Male,Undergraduate,UK,7.6,LinkedIn,Yes,6.0,4.5,Negative
+886,659,19,Female,Graduate,Other,6.1,LinkedIn,Yes,5.8,4.1,Negative
+887,676,19,Male,Graduate,Other,7.0,YouTube,Yes,5.4,5.9,Negative
+888,770,18,Male,Undergraduate,Other,6.0,YouTube,Yes,5.9,4.1,Negative
+889,669,24,Male,High School,Other,7.0,LinkedIn,Yes,5.0,4.5,Negative
+890,403,23,Female,Graduate,Other,2.7,Instagram,No,7.8,8.8,Positive
+891,311,21,Male,High School,USA,3.9,Snapchat,No,7.1,7.5,Positive
+892,494,19,Female,Graduate,Other,5.5,Twitter,Yes,5.4,5.2,Negative
+893,172,22,Male,Graduate,Other,1.9,Facebook,No,8.4,8.5,Positive
+894,158,23,Female,Undergraduate,Other,1.8,LinkedIn,No,8.2,7.2,Positive
+895,685,23,Male,High School,Other,4.9,Facebook,Yes,6.3,6.1,Neutral
+896,748,20,Male,Undergraduate,UK,4.3,LinkedIn,Yes,6.2,6.2,Neutral
+897,440,19,Female,High School,Other,2.9,YouTube,Yes,7.1,8.8,Positive
+898,497,22,Female,Graduate,Germany,7.2,Facebook,Yes,5.4,5.7,Negative
+899,433,22,Male,Undergraduate,Other,7.9,LinkedIn,Yes,4.7,4.1,Negative
+900,105,19,Female,Undergraduate,Germany,2.5,Instagram,No,8.3,7.2,Positive
+901,694,21,Female,Graduate,Other,3.8,LinkedIn,No,7.4,7.3,Positive
+902,266,20,Female,Undergraduate,Other,5.8,Snapchat,Yes,7.2,6.1,Neutral
+903,240,20,Male,Undergraduate,Other,5.9,Facebook,Yes,5.8,4.7,Negative
+904,151,22,Male,High School,Other,2.6,Instagram,No,7.5,8.8,Positive
+905,280,18,Female,Graduate,Other,5.2,Twitter,Yes,6.8,6.9,Neutral
+906,964,21,Male,High School,Other,1.7,Snapchat,No,8.5,7.7,Positive
+907,719,20,Male,Graduate,Australia,2.8,Twitter,No,7.0,7.8,Positive
+908,445,19,Male,Graduate,Other,3.8,Facebook,No,7.4,8.8,Positive
+909,29,24,Male,High School,Other,5.1,LinkedIn,Yes,6.5,6.8,Neutral
+910,205,23,Male,Graduate,India,3.7,Instagram,Yes,6.5,6.9,Neutral
+911,976,23,Female,Undergraduate,India,1.5,Snapchat,No,7.2,7.7,Positive
+912,531,18,Female,Graduate,UK,3.5,Facebook,No,7.9,8.5,Positive
+913,439,23,Male,Graduate,Other,3.8,Facebook,No,6.5,6.4,Neutral
+914,673,21,Female,Undergraduate,Other,4.1,YouTube,No,6.2,6.6,Neutral
+915,902,21,Female,High School,Other,5.4,Snapchat,Yes,6.3,6.5,Neutral
+916,591,21,Female,Graduate,Other,6.7,YouTube,Yes,5.5,4.9,Negative
+917,888,21,Male,High School,Other,7.4,Facebook,Yes,5.3,5.5,Negative
+918,621,24,Male,Undergraduate,India,3.8,Facebook,No,6.3,6.8,Neutral
+919,471,19,Male,Graduate,Other,7.4,LinkedIn,Yes,5.7,5.7,Negative
+920,709,22,Female,Undergraduate,Other,2.0,LinkedIn,No,7.5,8.3,Positive
+921,356,22,Male,Graduate,Other,7.3,Facebook,Yes,5.8,5.3,Negative
+922,142,24,Female,High School,Canada,5.8,Facebook,Yes,5.5,4.1,Negative
+923,468,22,Female,Undergraduate,Canada,7.2,Snapchat,Yes,5.1,4.6,Negative
+924,943,24,Female,Graduate,Other,3.6,LinkedIn,No,8.4,7.6,Positive
+925,680,21,Female,High School,Other,7.6,TikTok,Yes,5.2,4.1,Negative
+926,623,22,Female,Undergraduate,Other,3.8,TikTok,No,7.4,6.8,Neutral
+927,757,21,Male,Undergraduate,Other,6.1,Twitter,Yes,5.8,4.4,Negative
+928,667,20,Female,Graduate,UK,2.9,TikTok,No,7.5,7.9,Positive
+929,882,24,Female,High School,Other,3.7,Instagram,Yes,8.8,9.0,Positive
+930,641,21,Female,Undergraduate,Australia,7.0,Facebook,Yes,5.9,4.1,Negative
+931,67,22,Female,Undergraduate,Other,3.9,Instagram,No,7.7,8.3,Positive
+932,36,19,Male,High School,Other,6.0,YouTube,Yes,5.6,4.2,Negative
+933,81,18,Male,Undergraduate,Other,2.3,TikTok,No,8.0,7.2,Positive
+934,51,22,Female,Undergraduate,Other,2.3,TikTok,Yes,8.0,8.5,Positive
+935,887,19,Male,High School,India,3.5,Twitter,Yes,6.0,7.0,Neutral
+936,916,22,Male,High School,Other,7.8,Instagram,No,6.0,5.3,Negative
+937,886,19,Male,Undergraduate,UK,7.4,Instagram,Yes,5.2,4.7,Negative
+938,416,20,Female,Undergraduate,Germany,3.2,LinkedIn,No,8.9,7.5,Positive
+939,351,23,Male,Graduate,Australia,5.8,Twitter,Yes,4.8,5.0,Negative
+940,396,21,Female,Undergraduate,Other,6.9,Instagram,Yes,5.7,4.6,Negative
+941,839,22,Male,High School,Other,2.6,Twitter,No,8.2,7.2,Positive
+942,481,20,Male,Undergraduate,Other,2.3,YouTube,No,7.2,7.4,Positive
+943,988,23,Male,Graduate,USA,5.5,Instagram,Yes,5.9,4.3,Negative
+944,756,24,Male,Graduate,Australia,4.0,Snapchat,No,8.6,8.6,Positive
+945,349,19,Male,Undergraduate,Other,6.2,LinkedIn,No,4.7,4.3,Negative
+946,963,18,Male,Graduate,Other,4.7,Snapchat,No,6.1,6.6,Neutral
+947,429,20,Female,Graduate,UK,3.7,YouTube,No,8.6,8.4,Positive
+948,855,19,Female,Undergraduate,Other,6.0,LinkedIn,No,6.0,5.8,Negative
+949,538,24,Male,Graduate,Other,7.8,TikTok,Yes,5.0,4.8,Negative
+950,413,20,Male,Graduate,USA,3.9,Instagram,No,6.6,6.8,Neutral
+951,713,19,Female,Undergraduate,Other,7.2,YouTube,Yes,5.9,5.0,Negative
+952,96,21,Female,High School,Other,6.2,Twitter,No,5.4,5.4,Negative
+953,561,21,Female,Undergraduate,Canada,7.7,Twitter,Yes,5.6,4.5,Negative
+954,1,22,Male,High School,USA,4.0,Twitter,No,7.6,8.6,Positive
+955,647,22,Female,Undergraduate,USA,4.2,LinkedIn,No,6.8,6.5,Neutral
+956,769,24,Female,Graduate,USA,3.9,LinkedIn,No,7.2,6.7,Neutral
+957,527,21,Male,High School,UK,4.7,TikTok,Yes,6.2,6.3,Neutral
+958,195,23,Male,High School,India,7.3,Snapchat,No,5.0,5.8,Negative
+959,139,23,Female,High School,India,6.4,TikTok,No,5.3,4.9,Negative
+960,38,20,Female,Graduate,Other,3.3,YouTube,No,7.4,7.1,Positive
+961,696,19,Female,Graduate,Other,6.7,Twitter,Yes,6.0,4.6,Negative
+962,235,21,Male,High School,Other,7.6,Facebook,Yes,5.1,4.3,Negative
+963,464,23,Male,High School,Other,4.5,Instagram,Yes,6.6,6.3,Neutral
+964,303,19,Male,Graduate,Other,3.0,YouTube,No,7.1,8.3,Positive
+965,604,21,Female,High School,Other,6.2,Facebook,No,5.1,4.6,Negative
+966,727,18,Female,High School,Other,6.6,Instagram,Yes,5.4,5.4,Negative
+967,503,23,Male,Graduate,Other,8.4,Twitter,Yes,4.6,5.6,Negative
+968,409,23,Female,Undergraduate,UK,7.0,Snapchat,Yes,5.6,5.9,Negative
+969,848,23,Female,High School,USA,7.9,Snapchat,Yes,5.8,5.1,Negative
+970,600,24,Female,Graduate,Other,3.6,Facebook,No,8.4,8.9,Positive
+971,861,24,Male,Undergraduate,Canada,5.5,Snapchat,Yes,4.6,5.1,Negative
+972,243,21,Male,Graduate,Other,2.0,Instagram,No,7.1,7.7,Positive
+973,705,19,Male,High School,Australia,5.8,Facebook,Yes,7.4,6.2,Neutral
+974,940,18,Female,Graduate,Other,6.3,YouTube,Yes,5.5,4.2,Negative
+975,127,19,Male,Undergraduate,Other,3.2,LinkedIn,No,9.0,8.3,Positive
+976,333,24,Female,High School,Other,1.7,YouTube,No,8.5,8.8,Positive
+977,55,18,Female,Graduate,Other,7.0,Snapchat,Yes,4.8,4.4,Negative
+978,339,22,Male,Undergraduate,Other,4.8,Snapchat,No,6.4,6.4,Neutral
+979,307,24,Female,Undergraduate,Other,6.4,Facebook,No,5.0,4.5,Negative
+980,609,23,Male,Undergraduate,India,1.8,TikTok,Yes,8.7,7.5,Positive
+981,996,18,Male,Graduate,Other,7.0,Twitter,Yes,5.1,4.8,Negative
+982,820,22,Male,High School,Other,2.6,YouTube,No,7.7,8.4,Positive
+983,533,21,Female,High School,Other,1.7,Twitter,No,7.3,8.0,Positive
+984,911,20,Male,Graduate,Other,5.0,Instagram,No,7.0,6.8,Neutral
+985,972,23,Male,Undergraduate,Other,6.0,Instagram,Yes,5.4,5.1,Negative
+986,905,19,Female,Undergraduate,Other,8.3,YouTube,No,5.9,4.7,Negative
+987,870,21,Male,High School,Other,3.7,LinkedIn,No,7.0,8.5,Positive
+988,381,18,Female,Graduate,Other,8.4,Snapchat,Yes,5.5,5.6,Negative
+989,359,19,Female,Undergraduate,Other,5.5,Twitter,No,5.1,5.3,Negative
+990,284,21,Male,Graduate,Other,8.0,YouTube,Yes,5.0,4.6,Negative
+991,547,22,Male,Undergraduate,Australia,2.2,YouTube,No,8.6,8.6,Positive
+992,502,22,Female,Undergraduate,Other,7.2,Twitter,Yes,5.9,5.3,Negative
+993,173,18,Male,Graduate,Other,5.9,Instagram,Yes,5.6,4.5,Negative
+994,884,24,Male,Undergraduate,Other,7.0,Instagram,Yes,5.8,5.1,Negative
+995,163,18,Female,Graduate,Germany,1.9,YouTube,No,7.7,7.8,Positive
+996,759,20,Male,Graduate,Other,6.0,YouTube,Yes,5.3,5.0,Negative
+997,923,18,Male,High School,India,5.3,Snapchat,No,6.3,6.6,Neutral
+998,241,18,Male,Undergraduate,Other,7.1,Snapchat,No,4.6,5.2,Negative
+999,880,22,Female,Graduate,Other,6.2,YouTube,Yes,5.6,4.6,Negative
+1000,1,19,Female,Undergraduate,Bangladesh,5.2,Instagram,Yes,6.5,6.0,Negative
+1001,2,22,Male,Graduate,India,2.1,Twitter,No,7.5,8.0,Neutral
+1002,3,20,Female,Undergraduate,USA,6.0,TikTok,Yes,5.0,5.0,Negative
+1003,4,18,Male,High School,UK,3.0,YouTube,No,7.0,7.0,Positive
+1004,5,21,Male,Graduate,Canada,4.5,Facebook,Yes,6.0,6.0,Negative
+1005,6,19,Female,Undergraduate,Australia,7.2,Instagram,Yes,4.5,4.0,Negative
+1006,7,23,Male,Graduate,Germany,1.5,LinkedIn,No,8.0,9.0,Neutral
+1007,8,20,Female,Undergraduate,Brazil,5.8,Snapchat,Yes,6.0,6.0,Negative
+1008,9,18,Male,High School,Japan,4.0,TikTok,No,6.5,7.0,Positive
+1009,10,21,Female,Graduate,South Korea,3.3,Instagram,No,7.0,7.0,Positive
+1010,11,19,Male,Undergraduate,France,4.8,Snapchat,Yes,6.2,5.0,Negative
+1011,12,20,Female,Undergraduate,Spain,5.5,TikTok,Yes,5.8,6.0,Negative
+1012,13,22,Male,Graduate,Italy,2.8,LinkedIn,No,7.2,8.0,Positive
+1013,14,18,Female,High School,Mexico,6.5,Instagram,Yes,5.5,5.0,Negative
+1014,15,21,Male,Undergraduate,Russia,3.7,YouTube,No,6.8,7.0,Positive
+1015,16,20,Female,Undergraduate,China,4.2,TikTok,Yes,6.0,6.0,Negative
+1016,17,24,Male,Graduate,Sweden,2.0,LinkedIn,No,7.8,8.0,Neutral
+1017,18,19,Female,High School,Norway,5.0,Instagram,Yes,5.7,5.0,Negative
+1018,19,21,Male,Undergraduate,Denmark,3.5,Facebook,No,6.7,7.0,Positive
+1019,20,20,Female,Undergraduate,Netherlands,4.7,Snapchat,Yes,5.9,6.0,Negative
+1020,21,18,Male,High School,Belgium,5.3,TikTok,Yes,5.5,5.0,Negative
+1021,22,23,Female,Graduate,Switzerland,2.5,LinkedIn,No,7.3,8.0,Positive
+1022,23,19,Male,Undergraduate,Austria,4.9,Instagram,Yes,5.8,6.0,Negative
+1023,24,20,Female,Undergraduate,Portugal,5.7,TikTok,Yes,5.4,5.0,Negative
+1024,25,22,Male,Graduate,Greece,3.2,Facebook,No,6.9,7.0,Positive
+1025,26,19,Female,High School,Ireland,6.1,Instagram,Yes,5.2,5.0,Negative
+1026,27,21,Male,Undergraduate,New Zealand,3.8,YouTube,No,6.6,7.0,Positive
+1027,28,20,Female,Undergraduate,Singapore,4.4,TikTok,Yes,5.9,6.0,Negative
+1028,29,24,Male,Graduate,Malaysia,2.2,LinkedIn,No,7.4,8.0,Neutral
+1029,30,19,Female,High School,Thailand,5.9,Instagram,Yes,5.3,5.0,Negative
+1030,31,21,Male,Undergraduate,Vietnam,3.6,Facebook,No,6.7,7.0,Positive
+1031,32,20,Female,Undergraduate,Philippines,4.8,Snapchat,Yes,5.7,6.0,Negative
+1032,33,18,Male,High School,Indonesia,5.4,TikTok,Yes,5.4,5.0,Negative
+1033,34,23,Female,Graduate,Taiwan,2.6,LinkedIn,No,7.2,8.0,Positive
+1034,35,19,Male,Undergraduate,Hong Kong,4.7,Instagram,Yes,5.8,6.0,Negative
+1035,36,20,Female,Undergraduate,Turkey,5.6,TikTok,Yes,5.5,5.0,Negative
+1036,37,22,Male,Graduate,Israel,3.1,Facebook,No,6.8,7.0,Positive
+1037,38,19,Female,High School,UAE,6.2,Instagram,Yes,5.1,5.0,Negative
+1038,39,21,Male,Undergraduate,Egypt,3.9,YouTube,No,6.5,7.0,Negative
+1039,40,20,Female,Undergraduate,Morocco,4.5,TikTok,Yes,5.8,6.0,Negative
+1040,41,24,Male,Graduate,South Africa,2.3,LinkedIn,No,7.3,8.0,Positive
+1041,42,19,Female,High School,Nigeria,5.8,Instagram,Yes,5.4,5.0,Negative
+1042,43,21,Male,Undergraduate,Kenya,3.7,Facebook,No,6.6,7.0,Positive
+1043,44,20,Female,Undergraduate,Ghana,4.6,Snapchat,Yes,5.7,6.0,Negative
+1044,45,18,Male,High School,Argentina,5.5,TikTok,Yes,5.3,5.0,Negative
+1045,46,23,Female,Graduate,Chile,2.7,LinkedIn,No,7.1,8.0,Positive
+1046,47,19,Male,Undergraduate,Colombia,4.8,Instagram,Yes,5.9,6.0,Negative
+1047,48,20,Female,Undergraduate,Peru,5.5,TikTok,Yes,5.6,5.0,Negative
+1048,49,22,Male,Graduate,Venezuela,3.3,Facebook,No,6.7,7.0,Positive
+1049,50,19,Female,High School,Ecuador,6.3,Instagram,Yes,5.2,5.0,Negative
+1050,51,21,Male,Undergraduate,Uruguay,3.8,YouTube,No,6.4,7.0,Negative
+1051,52,20,Female,Undergraduate,Paraguay,4.7,TikTok,Yes,5.8,6.0,Negative
+1052,53,24,Male,Graduate,Bolivia,2.4,LinkedIn,No,7.2,8.0,Positive
+1053,54,19,Female,High School,Costa Rica,5.7,Instagram,Yes,5.5,5.0,Negative
+1054,55,21,Male,Undergraduate,Panama,3.6,Facebook,No,6.5,7.0,Positive
+1055,56,20,Female,Undergraduate,Jamaica,4.9,Snapchat,Yes,5.6,6.0,Negative
+1056,57,18,Male,High School,Trinidad,5.6,TikTok,Yes,5.2,5.0,Negative
+1057,58,23,Female,Graduate,Bahamas,2.8,LinkedIn,No,7.0,8.0,Positive
+1058,59,19,Male,Undergraduate,Iceland,4.6,Instagram,Yes,5.9,6.0,Negative
+1059,60,20,Female,Undergraduate,Finland,5.4,TikTok,Yes,5.7,5.0,Negative
+1060,61,22,Male,Graduate,Poland,3.1,Facebook,No,7.1,7.0,Positive
+1061,62,19,Female,Undergraduate,Romania,5.6,Instagram,Yes,5.6,5.0,Negative
+1062,63,20,Male,Undergraduate,Hungary,4.2,TikTok,Yes,6.0,6.0,Negative
+1063,64,18,Female,High School,Czech Republic,6.1,Snapchat,Yes,5.2,4.0,Negative
+1064,65,23,Male,Graduate,Slovakia,2.3,LinkedIn,No,7.4,8.0,Neutral
+1065,66,21,Female,Undergraduate,Croatia,4.8,Instagram,Yes,5.8,6.0,Negative
+1066,67,20,Male,Undergraduate,Serbia,3.9,YouTube,No,6.5,7.0,Negative
+1067,68,19,Female,High School,Slovenia,5.7,TikTok,Yes,5.4,5.0,Negative
+1068,69,22,Male,Graduate,Bulgaria,2.8,LinkedIn,No,7.2,8.0,Positive
+1069,70,20,Female,Undergraduate,Estonia,4.5,Instagram,Yes,5.9,6.0,Negative
+1070,71,18,Male,High School,Latvia,5.4,Snapchat,Yes,5.5,5.0,Negative
+1071,72,21,Female,Graduate,Lithuania,3.2,Facebook,No,6.8,7.0,Positive
+1072,73,19,Male,Undergraduate,Ukraine,4.9,TikTok,Yes,5.7,6.0,Negative
+1073,74,20,Female,Undergraduate,Moldova,5.8,Instagram,Yes,5.3,5.0,Negative
+1074,75,23,Male,Graduate,Belarus,2.5,LinkedIn,No,7.3,8.0,Positive
+1075,76,21,Female,Undergraduate,Kazakhstan,4.6,Snapchat,Yes,5.8,6.0,Negative
+1076,77,19,Male,High School,Uzbekistan,5.5,TikTok,Yes,5.4,5.0,Negative
+1077,78,22,Female,Graduate,Kyrgyzstan,2.9,Facebook,No,7.0,7.0,Positive
+1078,79,20,Male,Undergraduate,Tajikistan,4.7,YouTube,Yes,5.9,6.0,Negative
+1079,80,18,Female,High School,Armenia,5.9,Instagram,Yes,5.2,5.0,Negative
+1080,81,21,Male,Graduate,Georgia,3.0,LinkedIn,No,7.1,8.0,Positive
+1081,82,19,Female,Undergraduate,Azerbaijan,4.8,TikTok,Yes,5.7,6.0,Negative
+1082,83,20,Male,Undergraduate,Cyprus,3.8,Facebook,No,6.6,7.0,Negative
+1083,84,22,Female,Graduate,Malta,2.7,LinkedIn,No,7.2,8.0,Positive
+1084,85,18,Male,High School,Luxembourg,5.6,Snapchat,Yes,5.3,5.0,Negative
+1085,86,21,Female,Undergraduate,Monaco,4.5,Instagram,Yes,5.8,6.0,Negative
+1086,87,19,Male,High School,Andorra,5.3,TikTok,Yes,5.5,5.0,Negative
+1087,88,23,Female,Graduate,San Marino,2.6,LinkedIn,No,7.3,8.0,Positive
+1088,89,20,Male,Undergraduate,Vatican City,4.4,YouTube,Yes,6.0,6.0,Negative
+1089,90,18,Female,High School,Liechtenstein,5.8,Instagram,Yes,5.2,5.0,Negative
+1090,91,22,Male,Graduate,Montenegro,2.9,Facebook,No,7.0,7.0,Positive
+1091,92,19,Female,Undergraduate,Albania,4.7,TikTok,Yes,5.8,6.0,Negative
+1092,93,21,Male,Undergraduate,North Macedonia,3.7,Snapchat,No,6.5,7.0,Negative
+1093,94,20,Female,High School,Kosovo,5.5,Instagram,Yes,5.4,5.0,Negative
+1094,95,23,Male,Graduate,Bosnia,2.4,LinkedIn,No,7.4,8.0,Positive
+1095,96,19,Female,Undergraduate,Qatar,4.9,TikTok,Yes,5.7,6.0,Negative
+1096,97,18,Male,High School,Kuwait,5.7,Snapchat,Yes,5.3,5.0,Negative
+1097,98,22,Female,Graduate,Bahrain,2.8,LinkedIn,No,7.1,8.0,Positive
+1098,99,20,Male,Undergraduate,Oman,4.6,Instagram,Yes,5.9,6.0,Negative
+1099,100,21,Female,Undergraduate,Jordan,5.4,TikTok,Yes,5.5,5.0,Negative
+1100,101,19,Male,High School,Lebanon,5.8,YouTube,Yes,5.2,5.0,Negative
+1101,102,23,Female,Graduate,Iraq,2.5,LinkedIn,No,7.3,8.0,Positive
+1102,103,20,Male,Undergraduate,Yemen,4.7,Facebook,Yes,5.8,6.0,Negative
+1103,104,18,Female,High School,Syria,5.6,Instagram,Yes,5.4,5.0,Negative
+1104,105,22,Male,Graduate,Afghanistan,2.9,LinkedIn,No,7.0,7.0,Positive
+1105,106,19,Female,Undergraduate,Pakistan,4.8,TikTok,Yes,5.7,6.0,Negative
+1106,107,21,Male,Undergraduate,Nepal,3.8,YouTube,No,6.6,7.0,Negative
+1107,108,20,Female,High School,Bhutan,5.5,Snapchat,Yes,5.5,5.0,Negative
+1108,109,23,Male,Graduate,Sri Lanka,2.6,LinkedIn,No,7.2,8.0,Positive
+1109,110,19,Female,Undergraduate,Maldives,4.9,Instagram,Yes,5.8,6.0,Negative
+1110,111,20,Male,Undergraduate,Bangladesh,6.1,Instagram,Yes,6.2,5.0,Negative
+1111,112,21,Female,Undergraduate,India,5.8,TikTok,Yes,5.9,6.0,Negative
+1112,113,19,Male,Undergraduate,Nepal,4.9,Facebook,No,7.1,7.0,Positive
+1113,114,22,Female,Graduate,Pakistan,5.5,Instagram,Yes,6.0,5.0,Negative
+1114,115,20,Male,Undergraduate,Sri Lanka,5.2,TikTok,Yes,6.3,6.0,Negative
+1115,116,19,Female,Undergraduate,Maldives,4.8,Instagram,No,7.2,8.0,Positive
+1116,117,21,Male,Graduate,Bangladesh,6.0,Facebook,Yes,5.8,5.0,Negative
+1117,118,20,Female,Undergraduate,India,5.7,Instagram,Yes,6.1,6.0,Negative
+1118,119,22,Male,Graduate,Nepal,4.7,TikTok,No,7.3,7.0,Positive
+1119,120,19,Female,Undergraduate,Pakistan,5.4,Instagram,Yes,6.2,5.0,Negative
+1120,121,20,Male,Undergraduate,Sri Lanka,5.9,Facebook,Yes,5.9,6.0,Negative
+1121,122,21,Female,Graduate,Maldives,4.6,Instagram,No,7.4,8.0,Positive
+1122,123,19,Male,Undergraduate,Bangladesh,5.3,TikTok,Yes,6.3,5.0,Negative
+1123,124,22,Female,Graduate,India,5.8,Instagram,Yes,5.8,6.0,Negative
+1124,125,20,Male,Undergraduate,Nepal,4.5,Facebook,No,7.5,7.0,Positive
+1125,126,21,Female,Graduate,Pakistan,5.2,Instagram,Yes,6.4,5.0,Negative
+1126,127,19,Male,Undergraduate,Sri Lanka,5.7,TikTok,Yes,5.7,6.0,Negative
+1127,128,20,Female,Undergraduate,Maldives,4.4,Instagram,No,7.6,8.0,Positive
+1128,129,22,Male,Graduate,Bangladesh,5.1,Facebook,Yes,6.5,5.0,Negative
+1129,130,21,Female,Graduate,India,5.6,Instagram,Yes,5.6,6.0,Negative
+1130,131,19,Male,Undergraduate,Nepal,4.3,TikTok,No,7.7,7.0,Positive
+1131,132,20,Female,Undergraduate,Pakistan,5.0,Instagram,Yes,6.6,5.0,Negative
+1132,133,22,Male,Graduate,Sri Lanka,5.5,Facebook,Yes,5.5,6.0,Negative
+1133,134,21,Female,Graduate,Maldives,4.2,Instagram,No,7.8,8.0,Positive
+1134,135,19,Male,Undergraduate,Bangladesh,4.9,TikTok,Yes,6.7,5.0,Negative
+1135,136,20,Female,Undergraduate,India,5.4,Instagram,Yes,5.4,6.0,Negative
+1136,137,22,Male,Graduate,Nepal,4.1,Facebook,No,7.9,7.0,Positive
+1137,138,21,Female,Graduate,Pakistan,4.8,Instagram,Yes,6.8,5.0,Negative
+1138,139,19,Male,Undergraduate,Sri Lanka,5.3,TikTok,Yes,5.3,6.0,Negative
+1139,140,20,Female,Undergraduate,Maldives,4.0,Instagram,No,8.0,8.0,Positive
+1140,141,22,Male,Graduate,Bangladesh,4.7,Facebook,Yes,6.9,5.0,Negative
+1141,142,21,Female,Graduate,India,5.2,Instagram,Yes,5.2,6.0,Negative
+1142,143,19,Male,Undergraduate,Nepal,3.9,TikTok,No,8.1,7.0,Positive
+1143,144,20,Female,Undergraduate,Pakistan,4.6,Instagram,Yes,7.0,5.0,Negative
+1144,145,22,Male,Graduate,Sri Lanka,5.1,Facebook,Yes,5.1,6.0,Negative
+1145,146,21,Female,Graduate,Maldives,3.8,Instagram,No,8.2,8.0,Positive
+1146,147,19,Male,Undergraduate,Bangladesh,4.5,TikTok,Yes,7.1,5.0,Negative
+1147,148,20,Female,Undergraduate,India,5.0,Instagram,Yes,5.0,6.0,Negative
+1148,149,22,Male,Graduate,Nepal,3.7,Facebook,No,8.3,7.0,Positive
+1149,150,21,Female,Graduate,Pakistan,4.4,Instagram,Yes,7.2,5.0,Negative
+1150,151,19,Male,Undergraduate,Sri Lanka,4.9,TikTok,Yes,4.9,6.0,Negative
+1151,152,20,Female,Undergraduate,Maldives,3.6,Instagram,No,8.4,8.0,Positive
+1152,153,22,Male,Graduate,Bangladesh,4.3,Facebook,Yes,7.3,5.0,Negative
+1153,154,21,Female,Graduate,India,4.8,Instagram,Yes,4.8,6.0,Negative
+1154,155,19,Male,Undergraduate,Nepal,3.5,TikTok,No,8.5,7.0,Positive
+1155,156,20,Female,Undergraduate,Pakistan,4.2,Instagram,Yes,7.4,5.0,Negative
+1156,157,22,Male,Graduate,Sri Lanka,4.7,Facebook,Yes,4.7,6.0,Negative
+1157,158,21,Female,Graduate,Maldives,3.4,Instagram,No,8.6,8.0,Positive
+1158,159,19,Male,Undergraduate,Bangladesh,4.1,TikTok,Yes,7.5,5.0,Negative
+1159,160,20,Female,Undergraduate,India,4.6,Instagram,Yes,4.6,6.0,Negative
+1160,161,19,Female,Undergraduate,Bangladesh,5.3,Instagram,Yes,6.1,5.0,Negative
+1161,162,21,Male,Graduate,India,4.8,Facebook,No,7.2,7.0,Negative
+1162,163,20,Female,Undergraduate,Nepal,5.5,TikTok,Yes,5.9,6.0,Negative
+1163,164,22,Male,Graduate,Pakistan,4.7,Instagram,Yes,6.3,5.0,Negative
+1164,165,19,Female,Undergraduate,Sri Lanka,5.1,Facebook,No,7.0,7.0,Positive
+1165,166,21,Male,Graduate,Maldives,5.4,TikTok,Yes,6.0,6.0,Negative
+1166,167,20,Female,Undergraduate,Bangladesh,4.9,Instagram,Yes,6.4,5.0,Negative
+1167,168,22,Male,Graduate,India,5.2,Facebook,No,7.1,7.0,Negative
+1168,169,19,Female,Undergraduate,Nepal,5.6,TikTok,Yes,5.8,6.0,Negative
+1169,170,21,Male,Graduate,Pakistan,4.6,Instagram,Yes,6.5,5.0,Negative
+1170,171,20,Female,Undergraduate,Sri Lanka,5.0,Facebook,No,7.3,7.0,Positive
+1171,172,22,Male,Graduate,Maldives,5.3,TikTok,Yes,5.7,6.0,Negative
+1172,173,19,Female,Undergraduate,Bangladesh,4.8,Instagram,Yes,6.6,5.0,Negative
+1173,174,21,Male,Graduate,India,5.1,Facebook,No,7.4,7.0,Negative
+1174,175,20,Female,Undergraduate,Nepal,5.7,TikTok,Yes,5.6,6.0,Negative
+1175,176,22,Male,Graduate,Pakistan,4.5,Instagram,Yes,6.7,5.0,Negative
+1176,177,19,Female,Undergraduate,Sri Lanka,4.9,Facebook,No,7.5,7.0,Positive
+1177,178,21,Male,Graduate,Maldives,5.2,TikTok,Yes,5.5,6.0,Negative
+1178,179,20,Female,Undergraduate,Bangladesh,4.7,Instagram,Yes,6.8,5.0,Negative
+1179,180,22,Male,Graduate,India,5.0,Facebook,No,7.6,7.0,Negative
+1180,181,19,Female,Undergraduate,Nepal,5.8,TikTok,Yes,5.4,6.0,Negative
+1181,182,21,Male,Graduate,Pakistan,4.4,Instagram,Yes,6.9,5.0,Negative
+1182,183,20,Female,Undergraduate,Sri Lanka,4.8,Facebook,No,7.7,7.0,Positive
+1183,184,22,Male,Graduate,Maldives,5.1,TikTok,Yes,5.3,6.0,Negative
+1184,185,19,Female,Undergraduate,Bangladesh,4.6,Instagram,Yes,7.0,5.0,Negative
+1185,186,21,Male,Graduate,India,4.9,Facebook,No,7.8,7.0,Negative
+1186,187,20,Female,Undergraduate,Nepal,5.9,TikTok,Yes,5.2,6.0,Negative
+1187,188,22,Male,Graduate,Pakistan,4.3,Instagram,Yes,7.1,5.0,Negative
+1188,189,19,Female,Undergraduate,Sri Lanka,4.7,Facebook,No,7.9,7.0,Positive
+1189,190,21,Male,Graduate,Maldives,5.0,TikTok,Yes,5.1,6.0,Negative
+1190,191,20,Female,Undergraduate,Bangladesh,4.5,Instagram,Yes,7.2,5.0,Negative
+1191,192,22,Male,Graduate,India,4.8,Facebook,No,8.0,7.0,Negative
+1192,193,19,Female,Undergraduate,Nepal,6.0,TikTok,Yes,5.0,6.0,Negative
+1193,194,21,Male,Graduate,Pakistan,4.2,Instagram,Yes,7.3,5.0,Negative
+1194,195,20,Female,Undergraduate,Sri Lanka,4.6,Facebook,No,8.1,7.0,Positive
+1195,196,22,Male,Graduate,Maldives,4.9,TikTok,Yes,4.9,6.0,Negative
+1196,197,19,Female,Undergraduate,Bangladesh,4.4,Instagram,Yes,7.4,5.0,Negative
+1197,198,21,Male,Graduate,India,4.7,Facebook,No,8.2,7.0,Negative
+1198,199,20,Female,Undergraduate,Nepal,6.1,TikTok,Yes,4.8,6.0,Negative
+1199,200,22,Male,Graduate,Pakistan,4.1,Instagram,Yes,7.5,5.0,Negative
+1200,201,19,Female,Undergraduate,Sri Lanka,4.5,Facebook,No,8.3,7.0,Positive
+1201,202,21,Male,Graduate,Maldives,4.8,TikTok,Yes,4.7,6.0,Negative
+1202,203,20,Female,Undergraduate,Bangladesh,4.3,Instagram,Yes,7.6,5.0,Negative
+1203,204,22,Male,Graduate,India,4.6,Facebook,No,8.4,7.0,Negative
+1204,205,19,Female,Undergraduate,Nepal,6.2,TikTok,Yes,4.6,6.0,Negative
+1205,206,21,Male,Graduate,Pakistan,4.0,Instagram,Yes,7.7,5.0,Negative
+1206,207,20,Female,Undergraduate,Sri Lanka,4.4,Facebook,No,8.5,7.0,Positive
+1207,208,22,Male,Graduate,Maldives,4.7,TikTok,Yes,4.5,6.0,Negative
+1208,209,19,Female,Undergraduate,Bangladesh,4.2,Instagram,Yes,7.8,5.0,Negative
+1209,210,21,Male,Graduate,India,4.5,Facebook,No,8.6,7.0,Negative
+1210,211,20,Female,Undergraduate,Nepal,6.3,TikTok,Yes,4.4,6.0,Negative
+1211,212,22,Male,Graduate,Pakistan,3.9,Instagram,Yes,7.9,5.0,Negative
+1212,213,19,Female,Undergraduate,Sri Lanka,4.3,Facebook,No,8.7,7.0,Positive
+1213,214,21,Male,Graduate,Maldives,4.6,TikTok,Yes,4.3,6.0,Negative
+1214,215,20,Female,Undergraduate,Bangladesh,4.1,Instagram,Yes,8.0,5.0,Negative
+1215,216,22,Male,Graduate,India,4.4,Facebook,No,8.8,7.0,Negative
+1216,217,19,Female,Undergraduate,Nepal,6.4,TikTok,Yes,4.2,6.0,Negative
+1217,218,21,Male,Graduate,Pakistan,3.8,Instagram,Yes,8.1,5.0,Negative
+1218,219,20,Female,Undergraduate,Sri Lanka,4.2,Facebook,No,8.9,7.0,Positive
+1219,220,22,Male,Graduate,Maldives,4.5,TikTok,Yes,4.1,6.0,Negative
+1220,221,19,Female,Undergraduate,USA,6.5,Instagram,Yes,6.0,5.0,Negative
+1221,222,21,Male,Graduate,UK,5.8,TikTok,Yes,6.5,6.0,Negative
+1222,223,20,Female,Undergraduate,Australia,4.5,Instagram,No,7.5,8.0,Positive
+1223,224,22,Male,Graduate,Germany,4.2,Facebook,No,7.8,7.0,Positive
+1224,225,19,Female,Undergraduate,Japan,3.8,LINE,No,7.9,8.0,Neutral
+1225,226,21,Male,Graduate,Italy,5.5,Instagram,Yes,6.8,6.0,Negative
+1226,227,20,Female,Undergraduate,South Korea,5.2,KakaoTalk,Yes,6.5,6.0,Negative
+1227,228,22,Male,Graduate,Russia,4.8,VKontakte,No,7.2,7.0,Positive
+1228,229,19,Female,Undergraduate,USA,7.0,TikTok,Yes,5.8,4.0,Negative
+1229,230,21,Male,Graduate,UK,5.5,Instagram,Yes,6.7,6.0,Negative
+1230,231,20,Female,Undergraduate,Australia,4.7,Facebook,No,7.4,7.0,Positive
+1231,232,22,Male,Graduate,Germany,4.0,Instagram,No,7.9,8.0,Positive
+1232,233,19,Female,Undergraduate,Japan,3.5,LINE,No,8.0,8.0,Neutral
+1233,234,21,Male,Graduate,Italy,5.7,TikTok,Yes,6.5,5.0,Negative
+1234,235,20,Female,Undergraduate,South Korea,5.0,KakaoTalk,Yes,6.8,6.0,Negative
+1235,236,22,Male,Graduate,Russia,4.5,VKontakte,No,7.4,7.0,Positive
+1236,237,19,Female,Undergraduate,USA,6.8,Instagram,Yes,5.9,4.0,Negative
+1237,238,21,Male,Graduate,UK,5.6,Facebook,Yes,6.6,6.0,Negative
+1238,239,20,Female,Undergraduate,Australia,4.6,Instagram,No,7.3,7.0,Positive
+1239,240,22,Male,Graduate,Germany,4.1,Facebook,No,7.7,8.0,Positive
+1240,241,19,Female,Undergraduate,Japan,3.7,LINE,No,7.8,8.0,Neutral
+1241,242,21,Male,Graduate,Italy,5.4,Instagram,Yes,6.7,5.0,Negative
+1242,243,20,Female,Undergraduate,South Korea,5.1,KakaoTalk,Yes,6.6,6.0,Negative
+1243,244,22,Male,Graduate,Russia,4.7,VKontakte,No,7.3,7.0,Positive
+1244,245,19,Female,Undergraduate,USA,6.9,TikTok,Yes,5.7,4.0,Negative
+1245,246,21,Male,Graduate,UK,5.7,Instagram,Yes,6.4,6.0,Negative
+1246,247,20,Female,Undergraduate,Australia,4.8,Facebook,No,7.2,7.0,Positive
+1247,248,22,Male,Graduate,Germany,3.9,Instagram,No,7.8,8.0,Positive
+1248,249,19,Female,Undergraduate,Japan,3.6,LINE,No,8.1,8.0,Neutral
+1249,250,21,Male,Graduate,Italy,5.6,TikTok,Yes,6.6,5.0,Negative
+1250,251,20,Female,Undergraduate,South Korea,4.9,KakaoTalk,Yes,6.9,6.0,Negative
+1251,252,22,Male,Graduate,Russia,4.6,VKontakte,No,7.5,7.0,Positive
+1252,253,19,Female,Undergraduate,USA,6.7,Instagram,Yes,5.8,4.0,Negative
+1253,254,21,Male,Graduate,UK,5.4,Facebook,Yes,6.5,6.0,Negative
+1254,255,20,Female,Undergraduate,Australia,4.4,Instagram,No,7.4,7.0,Positive
+1255,256,22,Male,Graduate,Germany,4.0,Facebook,No,7.6,8.0,Positive
+1256,257,19,Female,Undergraduate,Japan,3.4,LINE,No,8.2,8.0,Neutral
+1257,258,21,Male,Graduate,Italy,5.3,Instagram,Yes,6.8,5.0,Negative
+1258,259,20,Female,Undergraduate,South Korea,5.0,KakaoTalk,Yes,6.7,6.0,Negative
+1259,260,22,Male,Graduate,Russia,4.4,VKontakte,No,7.6,7.0,Positive
+1260,261,19,Female,Undergraduate,USA,6.6,TikTok,Yes,5.6,4.0,Negative
+1261,262,21,Male,Graduate,UK,5.3,Instagram,Yes,6.3,6.0,Negative
+1262,263,20,Female,Undergraduate,Australia,4.3,Facebook,No,7.5,7.0,Positive
+1263,264,22,Male,Graduate,Germany,3.8,Instagram,No,7.7,8.0,Positive
+1264,265,19,Female,Undergraduate,Japan,3.3,LINE,No,8.3,8.0,Neutral
+1265,266,21,Male,Graduate,Italy,5.2,TikTok,Yes,6.9,5.0,Negative
+1266,267,20,Female,Undergraduate,South Korea,4.8,KakaoTalk,Yes,7.0,6.0,Negative
+1267,268,22,Male,Graduate,Russia,4.3,VKontakte,No,7.7,7.0,Positive
+1268,269,19,Female,Undergraduate,USA,6.4,Instagram,Yes,5.7,4.0,Negative
+1269,270,21,Male,Graduate,UK,5.2,Facebook,Yes,6.4,6.0,Negative
+1270,271,20,Female,Undergraduate,Australia,4.5,Instagram,No,7.3,7.0,Positive
+1271,272,22,Male,Graduate,Germany,3.7,Facebook,No,7.8,8.0,Positive
+1272,273,19,Female,Undergraduate,Japan,3.2,LINE,No,8.4,8.0,Neutral
+1273,274,21,Male,Graduate,Italy,5.4,Instagram,Yes,6.7,5.0,Negative
+1274,275,20,Female,Undergraduate,South Korea,4.7,KakaoTalk,Yes,7.1,6.0,Negative
+1275,276,22,Male,Graduate,Russia,4.2,VKontakte,No,7.8,7.0,Positive
+1276,277,19,Female,Undergraduate,USA,6.6,TikTok,Yes,5.5,4.0,Negative
+1277,278,21,Male,Graduate,UK,5.1,Instagram,Yes,6.5,6.0,Negative
+1278,279,20,Female,Undergraduate,Australia,4.4,Facebook,No,7.4,7.0,Positive
+1279,280,22,Male,Graduate,Germany,3.6,Instagram,No,7.9,8.0,Positive
+1280,281,19,Female,Undergraduate,Japan,3.1,LINE,No,8.5,8.0,Neutral
+1281,282,21,Male,Graduate,Italy,5.3,TikTok,Yes,6.8,5.0,Negative
+1282,283,20,Female,Undergraduate,South Korea,4.6,KakaoTalk,Yes,7.2,6.0,Negative
+1283,284,22,Male,Graduate,Russia,4.1,VKontakte,No,7.9,7.0,Positive
+1284,285,19,Female,Undergraduate,USA,6.7,Instagram,Yes,5.4,4.0,Negative
+1285,286,21,Male,Graduate,UK,5.0,Facebook,Yes,6.6,6.0,Negative
+1286,287,20,Female,Undergraduate,Australia,4.3,Instagram,No,7.5,7.0,Positive
+1287,288,22,Male,Graduate,Germany,3.5,Facebook,No,8.0,8.0,Positive
+1288,289,19,Female,Undergraduate,Japan,3.0,LINE,No,8.6,8.0,Neutral
+1289,290,21,Male,Graduate,Italy,5.2,Instagram,Yes,6.9,5.0,Negative
+1290,291,20,Female,Undergraduate,South Korea,4.5,KakaoTalk,Yes,7.3,6.0,Negative
+1291,292,22,Male,Graduate,Russia,4.0,VKontakte,No,8.0,7.0,Positive
+1292,293,19,Female,Undergraduate,USA,6.8,TikTok,Yes,5.3,4.0,Negative
+1293,294,21,Male,Graduate,UK,4.9,Instagram,Yes,6.7,6.0,Negative
+1294,295,20,Female,Undergraduate,Australia,4.2,Facebook,No,7.6,7.0,Positive
+1295,296,22,Male,Graduate,Germany,3.4,Instagram,No,8.1,8.0,Positive
+1296,297,19,Female,Undergraduate,Japan,2.9,LINE,No,8.7,8.0,Neutral
+1297,298,21,Male,Graduate,Italy,5.1,TikTok,Yes,7.0,5.0,Negative
+1298,299,20,Female,Undergraduate,South Korea,4.4,KakaoTalk,Yes,7.4,6.0,Negative
+1299,300,22,Male,Graduate,Russia,3.9,VKontakte,No,8.1,7.0,Positive
+1300,301,19,Female,Undergraduate,USA,6.9,Instagram,Yes,5.2,4.0,Negative
+1301,302,21,Male,Graduate,UK,4.8,Facebook,Yes,6.8,6.0,Negative
+1302,303,20,Female,Undergraduate,Australia,4.1,Instagram,No,7.7,7.0,Positive
+1303,304,22,Male,Graduate,Germany,3.3,Facebook,No,8.2,8.0,Positive
+1304,305,19,Female,Undergraduate,Japan,2.8,LINE,No,8.8,8.0,Neutral
+1305,306,21,Male,Graduate,Italy,5.0,Instagram,Yes,7.1,5.0,Negative
+1306,307,20,Female,Undergraduate,South Korea,4.3,KakaoTalk,Yes,7.5,6.0,Negative
+1307,308,22,Male,Graduate,Russia,3.8,VKontakte,No,8.2,7.0,Positive
+1308,309,19,Female,Undergraduate,USA,7.0,TikTok,Yes,5.1,4.0,Negative
+1309,310,21,Male,Graduate,UK,4.7,Instagram,Yes,6.9,6.0,Negative
+1310,311,20,Female,Undergraduate,Australia,4.0,Facebook,No,7.8,7.0,Positive
+1311,312,22,Male,Graduate,Germany,3.2,Instagram,No,8.3,8.0,Positive
+1312,313,19,Female,Undergraduate,Japan,2.7,LINE,No,8.9,8.0,Neutral
+1313,314,21,Male,Graduate,Italy,4.9,TikTok,Yes,7.2,5.0,Negative
+1314,315,20,Female,Undergraduate,South Korea,4.2,KakaoTalk,Yes,7.6,6.0,Negative
+1315,316,22,Male,Graduate,Russia,3.7,VKontakte,No,8.3,7.0,Positive
+1316,317,19,Female,Undergraduate,USA,7.1,Instagram,Yes,5.0,4.0,Negative
+1317,318,21,Male,Graduate,UK,4.6,Facebook,Yes,7.0,6.0,Negative
+1318,319,20,Female,Undergraduate,Australia,3.9,Instagram,No,7.9,7.0,Positive
+1319,320,22,Male,Graduate,Germany,3.1,Facebook,No,8.4,8.0,Positive
+1320,321,19,Female,Undergraduate,Spain,5.2,Instagram,Yes,6.8,6.0,Negative
+1321,322,21,Male,Graduate,Denmark,4.1,Facebook,No,7.8,8.0,Positive
+1322,323,20,Female,Undergraduate,Ireland,5.0,Instagram,Yes,7.0,7.0,Negative
+1323,324,22,Male,Graduate,India,5.8,WhatsApp,Yes,6.5,5.0,Negative
+1324,325,19,Female,Undergraduate,Switzerland,4.0,Instagram,No,7.9,8.0,Positive
+1325,326,21,Male,Graduate,Turkey,5.5,Instagram,Yes,6.7,6.0,Negative
+1326,327,20,Female,Undergraduate,USA,6.8,TikTok,Yes,5.5,5.0,Negative
+1327,328,22,Male,Graduate,Mexico,5.6,WhatsApp,Yes,6.6,6.0,Negative
+1328,329,19,Female,Undergraduate,France,4.5,Instagram,No,7.5,7.0,Positive
+1329,330,21,Male,Graduate,Canada,5.3,Instagram,Yes,6.9,6.0,Negative
+1330,331,20,Female,Undergraduate,Spain,5.1,TikTok,Yes,6.7,6.0,Negative
+1331,332,22,Male,Graduate,Denmark,3.9,Facebook,No,7.9,8.0,Positive
+1332,333,19,Female,Undergraduate,Ireland,4.8,Instagram,Yes,7.1,7.0,Negative
+1333,334,21,Male,Graduate,India,5.9,WhatsApp,Yes,6.4,5.0,Negative
+1334,335,20,Female,Undergraduate,Switzerland,3.8,Instagram,No,8.0,8.0,Positive
+1335,336,22,Male,Graduate,Turkey,5.4,TikTok,Yes,6.8,6.0,Negative
+1336,337,19,Female,Undergraduate,USA,6.9,Instagram,Yes,5.4,5.0,Negative
+1337,338,21,Male,Graduate,Mexico,5.7,WhatsApp,Yes,6.5,6.0,Negative
+1338,339,20,Female,Undergraduate,France,4.4,Instagram,No,7.6,7.0,Positive
+1339,340,22,Male,Graduate,Canada,5.2,TikTok,Yes,7.0,6.0,Negative
+1340,341,19,Female,Undergraduate,Spain,5.0,Instagram,Yes,6.9,6.0,Negative
+1341,342,21,Male,Graduate,Denmark,3.8,Facebook,No,8.0,8.0,Positive
+1342,343,20,Female,Undergraduate,Ireland,4.7,TikTok,Yes,7.2,7.0,Negative
+1343,344,22,Male,Graduate,India,6.0,WhatsApp,Yes,6.3,5.0,Negative
+1344,345,19,Female,Undergraduate,Switzerland,3.7,Instagram,No,8.1,8.0,Positive
+1345,346,21,Male,Graduate,Turkey,5.3,Instagram,Yes,6.9,6.0,Negative
+1346,347,20,Female,Undergraduate,USA,7.0,TikTok,Yes,5.3,5.0,Negative
+1347,348,22,Male,Graduate,Mexico,5.8,WhatsApp,Yes,6.4,6.0,Negative
+1348,349,19,Female,Undergraduate,France,4.3,Instagram,No,7.7,7.0,Positive
+1349,350,21,Male,Graduate,Canada,5.1,Instagram,Yes,7.1,6.0,Negative
+1350,351,20,Female,Undergraduate,Spain,4.9,TikTok,Yes,7.0,6.0,Negative
+1351,352,22,Male,Graduate,Denmark,3.7,Facebook,No,8.1,8.0,Positive
+1352,353,19,Female,Undergraduate,Ireland,4.6,Instagram,Yes,7.3,7.0,Negative
+1353,354,21,Male,Graduate,India,6.1,WhatsApp,Yes,6.2,5.0,Negative
+1354,355,20,Female,Undergraduate,Switzerland,3.6,Instagram,No,8.2,8.0,Positive
+1355,356,22,Male,Graduate,Turkey,5.2,TikTok,Yes,7.0,6.0,Negative
+1356,357,19,Female,Undergraduate,USA,7.1,Instagram,Yes,5.2,5.0,Negative
+1357,358,21,Male,Graduate,Mexico,5.9,WhatsApp,Yes,6.3,6.0,Negative
+1358,359,20,Female,Undergraduate,France,4.2,Instagram,No,7.8,7.0,Positive
+1359,360,22,Male,Graduate,Canada,5.0,TikTok,Yes,7.2,6.0,Negative
+1360,361,19,Female,Undergraduate,Spain,4.8,Instagram,Yes,7.1,6.0,Negative
+1361,362,21,Male,Graduate,Denmark,3.6,Facebook,No,8.2,8.0,Positive
+1362,363,20,Female,Undergraduate,Ireland,4.5,TikTok,Yes,7.4,7.0,Negative
+1363,364,22,Male,Graduate,India,6.2,WhatsApp,Yes,6.1,5.0,Negative
+1364,365,19,Female,Undergraduate,Switzerland,3.5,Instagram,No,8.3,8.0,Positive
+1365,366,21,Male,Graduate,Turkey,5.1,Instagram,Yes,7.1,6.0,Negative
+1366,367,20,Female,Undergraduate,USA,7.2,TikTok,Yes,5.1,5.0,Negative
+1367,368,22,Male,Graduate,Mexico,6.0,WhatsApp,Yes,6.2,6.0,Negative
+1368,369,19,Female,Undergraduate,France,4.1,Instagram,No,7.9,7.0,Positive
+1369,370,21,Male,Graduate,Canada,4.9,Instagram,Yes,7.3,6.0,Negative
+1370,371,20,Female,Undergraduate,Spain,4.7,TikTok,Yes,7.2,6.0,Negative
+1371,372,22,Male,Graduate,Denmark,3.5,Facebook,No,8.3,8.0,Positive
+1372,373,19,Female,Undergraduate,Ireland,4.4,Instagram,Yes,7.5,7.0,Negative
+1373,374,21,Male,Graduate,India,6.3,WhatsApp,Yes,6.0,5.0,Negative
+1374,375,20,Female,Undergraduate,Switzerland,3.4,Instagram,No,8.4,8.0,Positive
+1375,376,22,Male,Graduate,Turkey,5.0,TikTok,Yes,7.2,6.0,Negative
+1376,377,19,Female,Undergraduate,USA,7.3,Instagram,Yes,5.0,5.0,Negative
+1377,378,21,Male,Graduate,Mexico,6.1,WhatsApp,Yes,6.1,6.0,Negative
+1378,379,20,Female,Undergraduate,France,4.0,Instagram,No,8.0,7.0,Positive
+1379,380,22,Male,Graduate,Canada,4.8,TikTok,Yes,7.4,6.0,Negative
+1380,381,19,Female,Undergraduate,Spain,4.6,Instagram,Yes,7.3,6.0,Negative
+1381,382,21,Male,Graduate,Denmark,3.4,Facebook,No,8.4,8.0,Positive
+1382,383,20,Female,Undergraduate,Ireland,4.3,TikTok,Yes,7.6,7.0,Negative
+1383,384,22,Male,Graduate,India,6.4,WhatsApp,Yes,5.9,5.0,Negative
+1384,385,19,Female,Undergraduate,Switzerland,3.3,Instagram,No,8.5,8.0,Positive
+1385,386,21,Male,Graduate,Turkey,4.9,Instagram,Yes,7.3,6.0,Negative
+1386,387,20,Female,Undergraduate,USA,7.4,TikTok,Yes,4.9,5.0,Negative
+1387,388,22,Male,Graduate,Mexico,6.2,WhatsApp,Yes,6.0,6.0,Negative
+1388,389,19,Female,Undergraduate,France,3.9,Instagram,No,8.1,7.0,Positive
+1389,390,21,Male,Graduate,Canada,4.7,Instagram,Yes,7.5,6.0,Negative
+1390,391,20,Female,Undergraduate,Spain,4.5,TikTok,Yes,7.4,6.0,Negative
+1391,392,22,Male,Graduate,Denmark,3.3,Facebook,No,8.5,8.0,Positive
+1392,393,19,Female,Undergraduate,Ireland,4.2,Instagram,Yes,7.7,7.0,Negative
+1393,394,21,Male,Graduate,India,6.5,WhatsApp,Yes,5.8,5.0,Negative
+1394,395,20,Female,Undergraduate,Switzerland,3.2,Instagram,No,8.6,8.0,Positive
+1395,396,22,Male,Graduate,Turkey,4.8,TikTok,Yes,7.4,6.0,Negative
+1396,397,19,Female,Undergraduate,USA,7.5,Instagram,Yes,4.8,5.0,Negative
+1397,398,21,Male,Graduate,Mexico,6.3,WhatsApp,Yes,5.9,6.0,Negative
+1398,399,20,Female,Undergraduate,France,3.8,Instagram,No,8.2,7.0,Positive
+1399,400,22,Male,Graduate,Canada,4.6,TikTok,Yes,7.6,6.0,Negative
+1400,401,19,Female,Undergraduate,Spain,4.4,Instagram,Yes,7.5,6.0,Negative
+1401,402,21,Male,Graduate,Denmark,3.2,Facebook,No,8.6,8.0,Positive
+1402,403,20,Female,Undergraduate,Ireland,4.1,TikTok,Yes,7.8,7.0,Negative
+1403,404,22,Male,Graduate,India,6.6,WhatsApp,Yes,5.7,5.0,Negative
+1404,405,19,Female,Undergraduate,Switzerland,3.1,Instagram,No,8.7,8.0,Positive
+1405,406,21,Male,Graduate,Turkey,4.7,Instagram,Yes,7.5,6.0,Negative
+1406,407,20,Female,Undergraduate,USA,7.6,TikTok,Yes,4.7,5.0,Negative
+1407,408,22,Male,Graduate,Mexico,6.4,WhatsApp,Yes,5.8,6.0,Negative
+1408,409,19,Female,Undergraduate,France,3.7,Instagram,No,8.3,7.0,Positive
+1409,410,21,Male,Graduate,Canada,4.5,Instagram,Yes,7.7,6.0,Negative
+1410,411,20,Female,Undergraduate,Spain,4.3,TikTok,Yes,7.6,6.0,Negative
+1411,412,22,Male,Graduate,Denmark,3.1,Facebook,No,8.7,8.0,Positive
+1412,413,19,Female,Undergraduate,Ireland,4.0,Instagram,Yes,7.9,7.0,Negative
+1413,414,21,Male,Graduate,India,6.7,WhatsApp,Yes,5.6,5.0,Negative
+1414,415,20,Female,Undergraduate,Switzerland,3.0,Instagram,No,8.8,8.0,Positive
+1415,416,22,Male,Graduate,Turkey,4.6,TikTok,Yes,7.6,6.0,Negative
+1416,417,19,Female,Undergraduate,USA,7.7,Instagram,Yes,4.6,5.0,Negative
+1417,418,21,Male,Graduate,Mexico,6.5,WhatsApp,Yes,5.7,6.0,Negative
+1418,419,20,Female,Undergraduate,France,3.6,Instagram,No,8.4,7.0,Positive
+1419,420,22,Male,Graduate,Canada,4.4,TikTok,Yes,7.8,6.0,Negative
+1420,421,19,Female,Undergraduate,Spain,4.2,Instagram,Yes,7.7,6.0,Negative
+1421,422,21,Male,Graduate,Denmark,3.0,Facebook,No,8.8,8.0,Positive
+1422,423,20,Female,Undergraduate,Ireland,3.9,TikTok,Yes,8.0,7.0,Negative
+1423,424,22,Male,Graduate,India,6.8,WhatsApp,Yes,5.5,5.0,Negative
+1424,425,19,Female,Undergraduate,Switzerland,2.9,Instagram,No,8.9,8.0,Positive
+1425,426,21,Male,Graduate,Turkey,4.5,Instagram,Yes,7.7,6.0,Negative
+1426,427,20,Female,Undergraduate,USA,7.8,TikTok,Yes,4.5,5.0,Negative
+1427,428,22,Male,Graduate,Mexico,6.6,WhatsApp,Yes,5.6,6.0,Negative
+1428,429,19,Female,Undergraduate,France,3.5,Instagram,No,8.5,7.0,Positive
+1429,430,21,Male,Graduate,Canada,4.3,Instagram,Yes,7.9,6.0,Negative
+1430,431,20,Female,Undergraduate,Spain,4.1,TikTok,Yes,7.8,6.0,Negative
+1431,432,22,Male,Graduate,Denmark,2.9,Facebook,No,8.9,8.0,Positive
+1432,433,19,Female,Undergraduate,Ireland,3.8,Instagram,Yes,8.1,7.0,Negative
+1433,434,21,Male,Graduate,India,6.9,WhatsApp,Yes,5.4,5.0,Negative
+1434,435,20,Female,Undergraduate,Switzerland,2.8,Instagram,No,9.0,8.0,Positive
+1435,436,22,Male,Graduate,Turkey,4.4,TikTok,Yes,7.8,6.0,Negative
+1436,437,19,Female,Undergraduate,USA,7.9,Instagram,Yes,4.4,5.0,Negative
+1437,438,21,Male,Graduate,Mexico,6.7,WhatsApp,Yes,5.5,6.0,Negative
+1438,439,20,Female,Undergraduate,France,3.4,Instagram,No,8.6,7.0,Positive
+1439,440,22,Male,Graduate,Canada,4.2,TikTok,Yes,8.0,6.0,Negative
+1440,441,19,Female,Undergraduate,Spain,4.0,Instagram,Yes,7.9,6.0,Negative
+1441,442,21,Male,Graduate,Denmark,2.8,Facebook,No,9.0,8.0,Positive
+1442,443,20,Female,Undergraduate,Ireland,3.7,TikTok,Yes,8.2,7.0,Negative
+1443,444,22,Male,Graduate,India,7.0,WhatsApp,Yes,5.3,5.0,Negative
+1444,445,19,Female,Undergraduate,Switzerland,2.7,Instagram,No,9.1,8.0,Positive
+1445,446,21,Male,Graduate,Turkey,4.3,Instagram,Yes,7.9,6.0,Negative
+1446,447,20,Female,Undergraduate,USA,8.0,TikTok,Yes,4.3,5.0,Negative
+1447,448,22,Male,Graduate,Mexico,6.8,WhatsApp,Yes,5.4,6.0,Negative
+1448,449,19,Female,Undergraduate,France,3.3,Instagram,No,8.7,7.0,Positive
+1449,450,21,Male,Graduate,Canada,4.1,Instagram,Yes,8.1,6.0,Negative
+1450,451,20,Female,Undergraduate,Spain,3.9,TikTok,Yes,8.0,6.0,Negative
+1451,452,22,Male,Graduate,Denmark,2.7,Facebook,No,9.1,8.0,Positive
+1452,453,19,Female,Undergraduate,Ireland,3.6,Instagram,Yes,8.3,7.0,Negative
+1453,454,21,Male,Graduate,India,7.1,WhatsApp,Yes,5.2,5.0,Negative
+1454,455,20,Female,Undergraduate,Switzerland,2.6,Instagram,No,9.2,8.0,Positive
+1455,456,22,Male,Graduate,Turkey,4.2,TikTok,Yes,8.0,6.0,Negative
+1456,457,19,Female,Undergraduate,USA,8.1,Instagram,Yes,4.2,5.0,Negative
+1457,458,21,Male,Graduate,Mexico,6.9,WhatsApp,Yes,5.3,6.0,Negative
+1458,459,20,Female,Undergraduate,France,3.2,Instagram,No,8.8,7.0,Positive
+1459,460,22,Male,Graduate,Canada,4.0,TikTok,Yes,8.2,6.0,Negative
+1460,461,19,Female,Undergraduate,Spain,3.8,Instagram,Yes,8.1,6.0,Negative
+1461,462,21,Male,Graduate,Denmark,2.6,Facebook,No,9.2,8.0,Positive
+1462,463,20,Female,Undergraduate,Ireland,3.5,TikTok,Yes,8.4,7.0,Negative
+1463,464,22,Male,Graduate,India,7.2,WhatsApp,Yes,5.1,5.0,Negative
+1464,465,19,Female,Undergraduate,Switzerland,2.5,Instagram,No,9.3,8.0,Positive
+1465,466,21,Male,Graduate,Turkey,4.1,Instagram,Yes,8.1,6.0,Negative
+1466,467,20,Female,Undergraduate,USA,8.2,TikTok,Yes,4.1,5.0,Negative
+1467,468,22,Male,Graduate,Mexico,7.0,WhatsApp,Yes,5.2,6.0,Negative
+1468,469,19,Female,Undergraduate,France,3.1,Instagram,No,8.9,7.0,Positive
+1469,470,21,Male,Graduate,Canada,3.9,Instagram,Yes,8.3,6.0,Negative
+1470,471,20,Female,Undergraduate,Spain,3.7,TikTok,Yes,8.2,6.0,Negative
+1471,472,22,Male,Graduate,Denmark,2.5,Facebook,No,9.3,8.0,Positive
+1472,473,19,Female,Undergraduate,Ireland,3.4,Instagram,Yes,8.5,7.0,Negative
+1473,474,21,Male,Graduate,India,7.3,WhatsApp,Yes,5.0,5.0,Negative
+1474,475,20,Female,Undergraduate,Switzerland,2.4,Instagram,No,9.4,8.0,Positive
+1475,476,22,Male,Graduate,Turkey,4.0,TikTok,Yes,8.2,6.0,Negative
+1476,477,19,Female,Undergraduate,USA,8.3,Instagram,Yes,4.0,5.0,Negative
+1477,478,21,Male,Graduate,Mexico,7.1,WhatsApp,Yes,5.1,6.0,Negative
+1478,479,20,Female,Undergraduate,France,3.0,Instagram,No,9.0,7.0,Positive
+1479,480,22,Male,Graduate,Canada,3.8,TikTok,Yes,8.4,6.0,Negative
+1480,481,19,Female,Undergraduate,Spain,3.6,Instagram,Yes,8.3,6.0,Negative
+1481,482,21,Male,Graduate,Denmark,2.4,Facebook,No,9.4,8.0,Positive
+1482,483,20,Female,Undergraduate,Ireland,3.3,TikTok,Yes,8.6,7.0,Negative
+1483,484,22,Male,Graduate,India,7.4,WhatsApp,Yes,4.9,5.0,Negative
+1484,485,19,Female,Undergraduate,Switzerland,2.3,Instagram,No,9.5,8.0,Positive
+1485,486,21,Male,Graduate,Turkey,3.9,Instagram,Yes,8.3,6.0,Negative
+1486,487,20,Female,Undergraduate,USA,8.4,TikTok,Yes,3.9,5.0,Negative
+1487,488,22,Male,Graduate,Mexico,7.2,WhatsApp,Yes,5.0,6.0,Negative
+1488,489,19,Female,Undergraduate,France,2.9,Instagram,No,9.1,7.0,Positive
+1489,490,21,Male,Graduate,Canada,3.7,Instagram,Yes,8.5,6.0,Negative
+1490,491,20,Female,Undergraduate,Spain,3.5,TikTok,Yes,8.4,6.0,Negative
+1491,492,22,Male,Graduate,Denmark,2.3,Facebook,No,9.5,8.0,Positive
+1492,493,19,Female,Undergraduate,Ireland,3.2,Instagram,Yes,8.7,7.0,Negative
+1493,494,21,Male,Graduate,India,7.5,WhatsApp,Yes,4.8,5.0,Negative
+1494,495,20,Female,Undergraduate,Switzerland,2.2,Instagram,No,9.6,8.0,Positive
+1495,496,22,Male,Graduate,Turkey,3.8,TikTok,Yes,8.4,6.0,Negative
+1496,497,19,Female,Undergraduate,USA,8.5,Instagram,Yes,3.8,5.0,Negative
+1497,498,21,Male,Graduate,Mexico,7.3,WhatsApp,Yes,4.9,6.0,Negative
+1498,499,20,Female,Undergraduate,France,2.8,Instagram,No,9.2,7.0,Positive
+1499,500,22,Male,Graduate,Canada,3.6,TikTok,Yes,8.6,6.0,Negative
+1500,501,19,Female,Undergraduate,Brazil,6.2,WhatsApp,Yes,6.3,6.0,Negative
+1501,502,21,Male,Graduate,China,4.5,WeChat,No,7.8,7.0,Positive
+1502,503,20,Female,Undergraduate,Netherlands,3.8,Instagram,No,8.2,8.0,Positive
+1503,504,22,Male,Graduate,New Zealand,4.7,Instagram,Yes,7.5,7.0,Negative
+1504,505,19,Female,Undergraduate,Singapore,5.1,TikTok,Yes,7.0,6.0,Negative
+1505,506,21,Male,Graduate,Malaysia,5.5,WhatsApp,Yes,6.8,6.0,Negative
+1506,507,20,Female,Undergraduate,UAE,6.5,Instagram,Yes,6.5,5.0,Negative
+1507,508,22,Male,Graduate,Poland,4.2,Facebook,No,7.9,7.0,Positive
+1508,509,19,Female,Undergraduate,India,6.8,WhatsApp,Yes,6.0,5.0,Negative
+1509,510,21,Male,Graduate,Canada,4.8,Instagram,Yes,7.4,7.0,Negative
+1510,511,20,Female,Undergraduate,Brazil,6.1,Instagram,Yes,6.4,6.0,Negative
+1511,512,22,Male,Graduate,China,4.4,WeChat,No,7.9,7.0,Positive
+1512,513,19,Female,Undergraduate,Netherlands,3.7,TikTok,No,8.3,8.0,Positive
+1513,514,21,Male,Graduate,New Zealand,4.6,Instagram,Yes,7.6,7.0,Negative
+1514,515,20,Female,Undergraduate,Singapore,5.2,TikTok,Yes,6.9,6.0,Negative
+1515,516,22,Male,Graduate,Malaysia,5.6,WhatsApp,Yes,6.7,6.0,Negative
+1516,517,19,Female,Undergraduate,UAE,6.6,Instagram,Yes,6.4,5.0,Negative
+1517,518,21,Male,Graduate,Poland,4.1,Facebook,No,8.0,7.0,Positive
+1518,519,20,Female,Undergraduate,India,6.9,WhatsApp,Yes,5.9,5.0,Negative
+1519,520,22,Male,Graduate,Canada,4.7,TikTok,Yes,7.5,7.0,Negative
+1520,521,19,Female,Undergraduate,Brazil,6.0,WhatsApp,Yes,6.5,6.0,Negative
+1521,522,21,Male,Graduate,China,4.3,WeChat,No,8.0,7.0,Positive
+1522,523,20,Female,Undergraduate,Netherlands,3.6,Instagram,No,8.4,8.0,Positive
+1523,524,22,Male,Graduate,New Zealand,4.5,Facebook,Yes,7.7,7.0,Negative
+1524,525,19,Female,Undergraduate,Singapore,5.3,TikTok,Yes,6.8,6.0,Negative
+1525,526,21,Male,Graduate,Malaysia,5.7,WhatsApp,Yes,6.6,6.0,Negative
+1526,527,20,Female,Undergraduate,UAE,6.7,Instagram,Yes,6.3,5.0,Negative
+1527,528,22,Male,Graduate,Poland,4.0,Facebook,No,8.1,7.0,Positive
+1528,529,19,Female,Undergraduate,India,7.0,WhatsApp,Yes,5.8,5.0,Negative
+1529,530,21,Male,Graduate,Canada,4.6,Instagram,Yes,7.6,7.0,Negative
+1530,531,20,Female,Undergraduate,Brazil,5.9,TikTok,Yes,6.6,6.0,Negative
+1531,532,22,Male,Graduate,China,4.2,WeChat,No,8.1,7.0,Positive
+1532,533,19,Female,Undergraduate,Netherlands,3.5,Instagram,No,8.5,8.0,Positive
+1533,534,21,Male,Graduate,New Zealand,4.4,Facebook,Yes,7.8,7.0,Negative
+1534,535,20,Female,Undergraduate,Singapore,5.4,TikTok,Yes,6.7,6.0,Negative
+1535,536,22,Male,Graduate,Malaysia,5.8,WhatsApp,Yes,6.5,6.0,Negative
+1536,537,19,Female,Undergraduate,UAE,6.8,Instagram,Yes,6.2,5.0,Negative
+1537,538,21,Male,Graduate,Poland,3.9,Facebook,No,8.2,7.0,Positive
+1538,539,20,Female,Undergraduate,India,7.1,WhatsApp,Yes,5.7,5.0,Negative
+1539,540,22,Male,Graduate,Canada,4.5,TikTok,Yes,7.7,7.0,Negative
+1540,541,19,Female,Undergraduate,Brazil,5.8,WhatsApp,Yes,6.7,6.0,Negative
+1541,542,21,Male,Graduate,China,4.1,WeChat,No,8.2,7.0,Positive
+1542,543,20,Female,Undergraduate,Netherlands,3.4,Instagram,No,8.6,8.0,Positive
+1543,544,22,Male,Graduate,New Zealand,4.3,Instagram,Yes,7.9,7.0,Negative
+1544,545,19,Female,Undergraduate,Singapore,5.5,TikTok,Yes,6.6,6.0,Negative
+1545,546,21,Male,Graduate,Malaysia,5.9,WhatsApp,Yes,6.4,6.0,Negative
+1546,547,20,Female,Undergraduate,UAE,6.9,Instagram,Yes,6.1,5.0,Negative
+1547,548,22,Male,Graduate,Poland,3.8,Facebook,No,8.3,7.0,Positive
+1548,549,19,Female,Undergraduate,India,7.2,WhatsApp,Yes,5.6,5.0,Negative
+1549,550,21,Male,Graduate,Canada,4.4,Instagram,Yes,7.8,7.0,Negative
+1550,551,20,Female,Undergraduate,Brazil,5.7,TikTok,Yes,6.8,6.0,Negative
+1551,552,22,Male,Graduate,China,4.0,WeChat,No,8.3,7.0,Positive
+1552,553,19,Female,Undergraduate,Netherlands,3.3,Instagram,No,8.7,8.0,Positive
+1553,554,21,Male,Graduate,New Zealand,4.2,Facebook,Yes,8.0,7.0,Negative
+1554,555,20,Female,Undergraduate,Singapore,5.6,TikTok,Yes,6.5,6.0,Negative
+1555,556,22,Male,Graduate,Malaysia,6.0,WhatsApp,Yes,6.3,6.0,Negative
+1556,557,19,Female,Undergraduate,UAE,7.0,Instagram,Yes,6.0,5.0,Negative
+1557,558,21,Male,Graduate,Poland,3.7,Facebook,No,8.4,7.0,Positive
+1558,559,20,Female,Undergraduate,India,7.3,WhatsApp,Yes,5.5,5.0,Negative
+1559,560,22,Male,Graduate,Canada,4.3,TikTok,Yes,7.9,7.0,Negative
+1560,561,19,Female,Undergraduate,Brazil,5.6,WhatsApp,Yes,6.9,6.0,Negative
+1561,562,21,Male,Graduate,China,3.9,WeChat,No,8.4,7.0,Positive
+1562,563,20,Female,Undergraduate,Netherlands,3.2,Instagram,No,8.8,8.0,Positive
+1563,564,22,Male,Graduate,New Zealand,4.1,Instagram,Yes,8.1,7.0,Negative
+1564,565,19,Female,Undergraduate,Singapore,5.7,TikTok,Yes,6.4,6.0,Negative
+1565,566,21,Male,Graduate,Malaysia,6.1,WhatsApp,Yes,6.2,6.0,Negative
+1566,567,20,Female,Undergraduate,UAE,7.1,Instagram,Yes,5.9,5.0,Negative
+1567,568,22,Male,Graduate,Poland,3.6,Facebook,No,8.5,7.0,Positive
+1568,569,19,Female,Undergraduate,India,7.4,WhatsApp,Yes,5.4,5.0,Negative
+1569,570,21,Male,Graduate,Canada,4.2,Instagram,Yes,8.0,7.0,Negative
+1570,571,20,Female,Undergraduate,Spain,6.1,Instagram,Yes,7.2,5.0,Negative
+1571,572,23,Male,Graduate,Denmark,3.8,Twitter,No,7.8,8.0,Positive
+1572,573,19,Female,Undergraduate,Ireland,5.5,TikTok,Yes,6.8,6.0,Negative
+1573,574,22,Male,Graduate,India,7.2,Facebook,Yes,5.9,4.0,Negative
+1574,575,21,Female,Undergraduate,Switzerland,4.2,Instagram,No,7.5,7.0,Positive
+1575,576,24,Male,Graduate,Turkey,6.8,TikTok,Yes,6.2,5.0,Negative
+1576,577,20,Female,Undergraduate,USA,5.9,Instagram,Yes,6.7,6.0,Negative
+1577,578,22,Male,Graduate,Mexico,6.5,Facebook,Yes,6.1,5.0,Negative
+1578,579,19,Female,Undergraduate,France,4.7,Twitter,No,7.4,7.0,Positive
+1579,580,23,Male,Graduate,Canada,5.2,Instagram,Yes,7.0,6.0,Negative
+1580,581,21,Female,Undergraduate,UK,6.3,TikTok,Yes,6.4,5.0,Negative
+1581,582,24,Male,Graduate,Italy,4.9,Facebook,No,7.3,7.0,Positive
+1582,583,20,Female,Undergraduate,Russia,6.7,Instagram,Yes,6.0,5.0,Negative
+1583,584,22,Male,Graduate,China,5.8,WeChat,Yes,6.5,6.0,Negative
+1584,585,19,Female,Undergraduate,Japan,4.5,Twitter,No,7.6,8.0,Positive
+1585,586,23,Male,Graduate,Poland,6.4,Facebook,Yes,6.3,5.0,Negative
+1586,587,21,Female,Undergraduate,Finland,4.1,Instagram,No,7.7,7.0,Positive
+1587,588,24,Male,Graduate,Spain,6.6,TikTok,Yes,6.2,5.0,Negative
+1588,589,20,Female,Undergraduate,Denmark,4.4,Instagram,No,7.4,7.0,Positive
+1589,590,22,Male,Graduate,Ireland,5.7,Twitter,Yes,6.8,6.0,Negative
+1590,591,19,Female,Undergraduate,India,7.0,Instagram,Yes,5.8,4.0,Negative
+1591,592,23,Male,Graduate,Switzerland,4.3,Facebook,No,7.5,7.0,Positive
+1592,593,21,Female,Undergraduate,Turkey,6.9,TikTok,Yes,6.1,5.0,Negative
+1593,594,24,Male,Graduate,USA,5.6,Instagram,Yes,6.9,6.0,Negative
+1594,595,20,Female,Undergraduate,Mexico,6.2,Facebook,Yes,6.3,5.0,Negative
+1595,596,21,Male,Undergraduate,France,5.8,Instagram,Yes,6.7,6.0,Negative
+1596,597,23,Female,Graduate,Canada,4.9,TikTok,No,7.3,7.0,Positive
+1597,598,20,Male,Undergraduate,UK,6.4,Facebook,Yes,6.2,5.0,Negative
+1598,599,22,Female,Graduate,Italy,5.1,Twitter,No,7.1,7.0,Positive
+1599,600,19,Male,Undergraduate,Russia,6.7,Instagram,Yes,6.0,4.0,Negative
+1600,601,24,Female,Graduate,China,5.5,WeChat,Yes,6.8,6.0,Negative
+1601,602,21,Male,Undergraduate,Japan,4.3,Twitter,No,7.6,8.0,Positive
+1602,603,23,Female,Graduate,Poland,6.2,Instagram,Yes,6.4,5.0,Negative
+1603,604,20,Male,Undergraduate,Finland,4.5,Facebook,No,7.4,7.0,Positive
+1604,605,22,Female,Graduate,Spain,6.3,TikTok,Yes,6.3,5.0,Negative
+1605,606,19,Male,Undergraduate,Denmark,4.7,Instagram,No,7.2,7.0,Positive
+1606,607,24,Female,Graduate,Ireland,5.9,Twitter,Yes,6.6,6.0,Negative
+1607,608,21,Male,Undergraduate,India,7.1,Facebook,Yes,5.7,4.0,Negative
+1608,609,23,Female,Graduate,Switzerland,4.4,Instagram,No,7.4,7.0,Positive
+1609,610,20,Male,Undergraduate,Turkey,6.6,TikTok,Yes,6.2,5.0,Negative
+1610,611,22,Female,Graduate,USA,5.4,Instagram,Yes,6.9,6.0,Negative
+1611,612,19,Male,Undergraduate,Mexico,6.5,Facebook,Yes,6.1,5.0,Negative
+1612,613,24,Female,Graduate,France,4.8,Twitter,No,7.3,7.0,Positive
+1613,614,21,Male,Undergraduate,Canada,5.7,Instagram,Yes,6.7,6.0,Negative
+1614,615,23,Female,Graduate,UK,6.1,TikTok,Yes,6.4,5.0,Negative
+1615,616,20,Male,Undergraduate,Italy,4.6,Facebook,No,7.2,7.0,Positive
+1616,617,22,Female,Graduate,Russia,6.8,Instagram,Yes,5.9,4.0,Negative
+1617,618,19,Male,Undergraduate,China,5.6,WeChat,Yes,6.8,6.0,Negative
+1618,619,24,Female,Graduate,Japan,4.2,Twitter,No,7.5,8.0,Positive
+1619,620,21,Male,Undergraduate,Poland,6.3,TikTok,Yes,6.3,5.0,Negative
+1620,621,23,Female,Graduate,Finland,4.4,Instagram,No,7.4,7.0,Positive
+1621,622,20,Male,Undergraduate,Spain,6.5,Facebook,Yes,6.2,5.0,Negative
+1622,623,22,Female,Graduate,Denmark,4.6,Twitter,No,7.3,7.0,Positive
+1623,624,19,Male,Undergraduate,Ireland,5.8,Instagram,Yes,6.6,6.0,Negative
+1624,625,24,Female,Graduate,India,7.0,TikTok,Yes,5.8,4.0,Negative
+1625,626,21,Male,Undergraduate,Switzerland,4.5,Facebook,No,7.3,7.0,Positive
+1626,627,23,Female,Graduate,Turkey,6.7,Instagram,Yes,6.1,5.0,Negative
+1627,628,20,Male,Undergraduate,USA,5.5,Twitter,Yes,6.8,6.0,Negative
+1628,629,22,Female,Graduate,Mexico,6.4,Facebook,Yes,6.2,5.0,Negative
+1629,630,19,Male,Undergraduate,France,4.7,Instagram,No,7.2,7.0,Positive
+1630,631,24,Female,Graduate,Canada,5.6,TikTok,Yes,6.7,6.0,Negative
+1631,632,21,Male,Undergraduate,UK,6.2,Facebook,Yes,6.3,5.0,Negative
+1632,633,23,Female,Graduate,Italy,4.8,Twitter,No,7.1,7.0,Positive
+1633,634,20,Male,Undergraduate,Russia,6.9,Instagram,Yes,5.9,4.0,Negative
+1634,635,22,Female,Graduate,China,5.7,WeChat,Yes,6.7,6.0,Negative
+1635,636,19,Male,Undergraduate,Japan,4.4,Twitter,No,7.4,8.0,Positive
+1636,637,24,Female,Graduate,Poland,6.1,TikTok,Yes,6.4,5.0,Negative
+1637,638,21,Male,Undergraduate,Finland,4.3,Instagram,No,7.5,7.0,Positive
+1638,639,23,Female,Graduate,Spain,6.4,Facebook,Yes,6.2,5.0,Negative
+1639,640,20,Male,Undergraduate,Denmark,4.5,Twitter,No,7.3,7.0,Positive
+1640,641,22,Female,Graduate,Ireland,5.9,Instagram,Yes,6.5,6.0,Negative
+1641,642,19,Male,Undergraduate,India,7.2,TikTok,Yes,5.7,4.0,Negative
+1642,643,24,Female,Graduate,Switzerland,4.6,Facebook,No,7.2,7.0,Positive
+1643,644,21,Male,Undergraduate,Turkey,6.8,Instagram,Yes,6.0,5.0,Negative
+1644,645,23,Female,Graduate,USA,5.3,Twitter,Yes,6.8,6.0,Negative
+1645,646,22,Male,Graduate,Mexico,6.3,Facebook,Yes,6.2,5.0,Negative
+1646,647,20,Female,Undergraduate,France,4.8,Instagram,No,7.1,7.0,Positive
+1647,648,23,Male,Graduate,Canada,5.7,TikTok,Yes,6.6,6.0,Negative
+1648,649,21,Female,Undergraduate,UK,6.2,Twitter,Yes,6.3,5.0,Negative
+1649,650,24,Male,Graduate,Italy,4.7,Facebook,No,7.2,7.0,Positive
+1650,651,19,Female,Undergraduate,Russia,6.8,Instagram,Yes,5.9,4.0,Negative
+1651,652,22,Male,Graduate,China,5.6,WeChat,Yes,6.7,6.0,Negative
+1652,653,20,Female,Undergraduate,Japan,4.3,Twitter,No,7.5,8.0,Positive
+1653,654,23,Male,Graduate,Poland,6.2,TikTok,Yes,6.3,5.0,Negative
+1654,655,21,Female,Undergraduate,Finland,4.4,Instagram,No,7.4,7.0,Positive
+1655,656,24,Male,Graduate,Spain,6.5,Facebook,Yes,6.1,5.0,Negative
+1656,657,19,Female,Undergraduate,Denmark,4.6,Twitter,No,7.3,7.0,Positive
+1657,658,22,Male,Graduate,Ireland,5.8,Instagram,Yes,6.6,6.0,Negative
+1658,659,20,Female,Undergraduate,India,7.1,TikTok,Yes,5.8,4.0,Negative
+1659,660,23,Male,Graduate,Switzerland,4.5,Facebook,No,7.3,7.0,Positive
+1660,661,21,Female,Undergraduate,Turkey,6.7,Instagram,Yes,6.0,5.0,Negative
+1661,662,24,Male,Graduate,USA,5.4,Twitter,Yes,6.8,6.0,Negative
+1662,663,19,Female,Undergraduate,Mexico,6.4,TikTok,Yes,6.2,5.0,Negative
+1663,664,22,Male,Graduate,France,4.7,Facebook,No,7.2,7.0,Positive
+1664,665,20,Female,Undergraduate,Canada,5.6,Instagram,Yes,6.7,6.0,Negative
+1665,666,23,Male,Graduate,UK,6.3,Twitter,Yes,6.2,5.0,Negative
+1666,667,21,Female,Undergraduate,Italy,4.8,TikTok,No,7.1,7.0,Positive
+1667,668,24,Male,Graduate,Russia,6.9,Instagram,Yes,5.9,4.0,Negative
+1668,669,19,Female,Undergraduate,China,5.7,WeChat,Yes,6.7,6.0,Negative
+1669,670,22,Male,Graduate,Japan,4.4,Twitter,No,7.4,8.0,Positive
+1670,671,20,Female,Undergraduate,Poland,6.1,Facebook,Yes,6.4,5.0,Negative
+1671,672,23,Male,Graduate,Finland,4.3,Instagram,No,7.5,7.0,Positive
+1672,673,21,Female,Undergraduate,Spain,6.4,TikTok,Yes,6.2,5.0,Negative
+1673,674,24,Male,Graduate,Denmark,4.5,Twitter,No,7.3,7.0,Positive
+1674,675,19,Female,Undergraduate,Ireland,5.9,Instagram,Yes,6.5,6.0,Negative
+1675,676,22,Male,Graduate,India,7.2,Facebook,Yes,5.7,4.0,Negative
+1676,677,20,Female,Undergraduate,Switzerland,4.6,TikTok,No,7.2,7.0,Positive
+1677,678,23,Male,Graduate,Turkey,6.8,Instagram,Yes,6.0,5.0,Negative
+1678,679,21,Female,Undergraduate,USA,5.3,Twitter,Yes,6.8,6.0,Negative
+1679,680,24,Male,Graduate,Mexico,6.2,Facebook,Yes,6.3,5.0,Negative
+1680,681,19,Female,Undergraduate,France,4.7,Instagram,No,7.2,7.0,Positive
+1681,682,22,Male,Graduate,Canada,5.8,TikTok,Yes,6.6,6.0,Negative
+1682,683,20,Female,Undergraduate,UK,6.1,Twitter,Yes,6.4,5.0,Negative
+1683,684,23,Male,Graduate,Italy,4.8,Facebook,No,7.1,7.0,Positive
+1684,685,21,Female,Undergraduate,Russia,6.7,Instagram,Yes,6.0,4.0,Negative
+1685,686,24,Male,Graduate,China,5.5,WeChat,Yes,6.8,6.0,Negative
+1686,687,19,Female,Undergraduate,Japan,4.2,Twitter,No,7.5,8.0,Positive
+1687,688,22,Male,Graduate,Poland,6.3,TikTok,Yes,6.2,5.0,Negative
+1688,689,20,Female,Undergraduate,Finland,4.4,Instagram,No,7.4,7.0,Positive
+1689,690,23,Male,Graduate,Spain,6.5,Facebook,Yes,6.1,5.0,Negative
+1690,691,21,Female,Undergraduate,Denmark,4.6,Twitter,No,7.3,7.0,Positive
+1691,692,24,Male,Graduate,Ireland,5.9,Instagram,Yes,6.5,6.0,Negative
+1692,693,19,Female,Undergraduate,India,7.0,TikTok,Yes,5.8,4.0,Negative
+1693,694,22,Male,Graduate,Switzerland,4.5,Facebook,No,7.3,7.0,Positive
+1694,695,20,Female,Undergraduate,Turkey,6.6,Instagram,Yes,6.1,5.0,Negative
+1695,696,23,Male,Graduate,USA,5.5,Twitter,Yes,6.7,6.0,Negative
+1696,697,21,Female,Undergraduate,Mexico,6.3,TikTok,Yes,6.2,5.0,Negative
+1697,698,24,Male,Graduate,France,4.8,Facebook,No,7.1,7.0,Positive
+1698,699,19,Female,Undergraduate,Canada,5.7,Instagram,Yes,6.6,6.0,Negative
+1699,700,22,Male,Graduate,UK,6.2,Twitter,Yes,6.3,5.0,Negative
+1700,701,20,Female,Undergraduate,Italy,4.7,TikTok,No,7.2,7.0,Positive
+1701,702,23,Male,Graduate,Russia,6.8,Instagram,Yes,5.9,4.0,Negative
+1702,703,21,Female,Undergraduate,China,5.6,WeChat,Yes,6.7,6.0,Negative
+1703,704,24,Male,Graduate,Japan,4.3,Twitter,No,7.5,8.0,Positive
+1704,705,19,Female,Undergraduate,Poland,6.2,Facebook,Yes,6.3,5.0,Negative
