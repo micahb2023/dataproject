@@ -34,6 +34,15 @@ For the Mental Health and Social Media Balance dataset, we calculated correlatio
 We interpreted correlation coefficients as measures of association. A positive coefficient indicates that two variables tend to increase together, while a negative coefficient indicates that one tends to decrease as the other increases. 
 
 ## Results and Discussion
+We found a strong positive correlation between sleep duration and mental health scores (r = 0.78537).
+
+![Scatter plot of sleep duration and mental health score](Sleep_Duration_and_Mental_Health_Score.png)
+
+*Figure 1. Sleep duration and mental health scores. The red line shows the linear regression trend.*
+
+![Box plot of sleep duration by Overall Impact](sleep_duration_overall_impact.png)
+
+*Figure 2. Sleep-duration distributions by reported Overall_Impact category.*
 
 
 
