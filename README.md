@@ -64,7 +64,9 @@ Figure 6 shows the relationship between sleep quality and happiness. The upward 
 
 Overall, these findings support our hypothesis that higher sleep quality is associated with lower stress and greater happiness. The results suggest that sleep quality is an important factor to consider when examining mental well-being.
 
-
+<p align="center">
+  <img src="presentation/Slee_Quality_And_Happiness.png" width="500">
+</p>
 
 ![Sleep Quality and Happiness](presentation/Slee_Quality_And_Happiness.png)
 <p align="center"><strong>Figure 6: Relationship between sleep quality and happiness</strong></p>
