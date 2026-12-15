@@ -42,9 +42,7 @@ In figures 1 and 2, we look at the relationship between screen time, stress, and
 </p>
 <p align="center"><strong>Figure 1,2: Relationships between screen time, stress, and happiness</strong></p>
 
-Figure 3 shows a downward trend between daily screen time and sleep quality. People with longer screen time generally reported lower sleep quality scores. Figure 4 shows that students with high academic confidence had an average screen time of about 5.8 hours per day, compared with 4.1 hours for students with low academic confidence.
-
-Overall, longer daily screen time was associated with lower sleep quality but higher academic confidence. The academic confidence result does not support our original hypothesis of a negative relationship between screen time and academic performance.
+Figure 3 shows a downward trend between daily screen time and sleep quality. People with longer screen time generally reported lower sleep quality scores. Figure 4 shows that students with low academic confidence had an average screen time of about 5.8 hours per day, compared with 4.1 hours for students with higher academic confidence. Overall, longer daily screen time was associated with lower sleep quality and lower academic confidence.
 
 <p align="center">
   <img src="presentation/fig3_caapstone.png" width="500">
