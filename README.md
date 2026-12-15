@@ -50,7 +50,11 @@ Overall, longer daily screen time was associated with lower sleep quality but hi
 
 Figure 5 shows the relationship between sleep quality and stress levels. The downward trend indicates that people with higher sleep quality scores generally have lower stress levels. The correlation coefficient of −0.585 shows a moderate negative relationship. Although stress levels vary among people with similar sleep quality scores, the overall pattern shows that better sleep quality is associated with lower stress.
 ![Sleep Quality and Stress](presentation/Sleep_Quality_and_Stress.png)
-<p align="center"><strong>Figure 5: Relationship between sleep quality and stress</strong></p>
+<p align="center">
+  <img src="./Sleep_Quality_and_Stress.png" width="600">
+  <br>
+  <strong>Figure 5: Relationship between sleep quality and stress</strong>
+</p>
 
 Figure 6 shows the relationship between sleep quality and happiness. The upward trend indicates that people with higher sleep quality scores generally report higher happiness scores. The correlation coefficient of 0.679 shows a moderately strong positive relationship.
 
