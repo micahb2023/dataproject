@@ -45,15 +45,27 @@ Overall, longer daily screen time was associated with lower sleep quality but hi
 ![Screen Time and Well-Being](presentation/Screen_Time_In_Relation_To_Sleep_Quality_And_Academic_Confidence.png)
 <p align="center"><strong>Figure 1,2:Screen time in relation to Sleep Quality and Academic Confidence</strong></p>
 
+
+This scatter plot shows the relationship between sleep quality and stress levels. The downward trend indicates that people with higher sleep quality scores generally have lower stress levels. The correlation coefficient of −0.585 shows a moderate negative relationship. Although stress levels vary among people with similar sleep quality scores, the overall pattern shows that better sleep quality is associated with lower stress.
+![Sleep Quality and Stress](presentation/Sleep_Quality_and_Stress.png)
+<p align="center"><strong>Figure 5: Relationship between sleep quality and stress</strong></p>
+
+The scatter plot shows the relationship between sleep quality and happiness. The upward trend indicates that people with higher sleep quality scores generally report higher happiness scores. The correlation coefficient of 0.679 shows a moderately strong positive relationship.
+
+Overall, these findings support our hypothesis that higher sleep quality is associated with lower stress and greater happiness. The results suggest that sleep quality is an important factor to consider when examining mental well-being.
+
+![Sleep Quality and Happiness](presentation/Slee_Quality_And_Happiness.png)
+<p align="center"><strong>Figure 6: Relationship between sleep quality and happiness</strong></p>
+
 The scatter plot shows a strong positive relationship between sleep duration and mental health scores (r = 0.78537). Students who reported more hours of sleep generally also reported higher mental health scores. The box plot shows a similar pattern across the Overall_Impact categories: the median sleep duration is lowest in the Negative group, higher in the Neutral group, and highest in the Positive group. Together, these plots show that longer sleep is associated with higher mental health scores and more positive reported Overall_Impact in this dataset.
 
 We found a strong positive correlation between sleep duration and mental health scores (r = 0.78537).
 
 ![Scatter plot of sleep duration and mental health score](presentation/Sleep_Duration_and_Mental_Health_Score.png)
-<p align="center"><strong>Figure : Sleep duration and mental health scores</strong></p>
+<p align="center"><strong>Figure 7: Sleep duration and mental health scores</strong></p>
 
 ![Box plot of sleep duration by Overall Impact](presentation/Sleep_Duration_by_Overall_Impact.png)
-<p align="center"><strong>Figure : Sleep duration by Overall Impact</strong></p>
+<p align="center"><strong>Figure 8: Sleep duration by Overall Impact</strong></p>
 
 
 
