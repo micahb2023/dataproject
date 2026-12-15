@@ -90,8 +90,12 @@ Our project had several challenges and limitations:
 - Correlation does not show causation: Our analysis found relationships between several measures, such as screen time and sleep quality, and sleep duration and mental health scores. However, correlation cannot show that one factor caused another. Other factors that we did not analyze may be related to both social media habits and well-being.
 - Measures of screen time may differ: Daily screen time and average daily social media use are not necessarily the same measure. Screen time may include activities beyond social media, depending on how the question was defined. Therefore, findings from these two measures should be interpreted separately.
 
-## Reference
+## Conclusion and future work
+Our results show that screen time and sleep are associated with several aspects of mental well-being. Longer daily screen time was related to higher stress, lower happiness, and lower sleep quality. Higher sleep quality was also associated with lower stress and greater happiness. In the student dataset, sleep duration had a strong positive correlation with mental health scores. Students in the positive overall impact group also tended to report longer sleep than those in the Negative group.
 
+As social media continues to play a larger role in daily life, future studies could examine how different types of social media use, such as messaging, watching videos, and scrolling through posts, relate to well-being. Researchers could also track people over time to better understand how changes in screen time relate to changes in sleep and stress. These findings could help develop media literacy programs that teach people to recognize unhealthy screen habits and make informed decisions about their social media use.
+
+## Reference
 - How Much Sleep Do You Really Need? - National Sleep Foundation: 
 https://www.thensf.org/how-many-hours-of-sleep-do-you-really-need/
 - About Sleep - Centers for Disease Control and Prevention (2024): [https://www.cdc.gov/sleep/about/](https://www.cdc.gov/sleep/about/)
