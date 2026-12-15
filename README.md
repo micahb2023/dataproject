@@ -47,7 +47,7 @@ Figure 3 shows a downward trend between daily screen time and sleep quality. Peo
 Overall, longer daily screen time was associated with lower sleep quality but higher academic confidence. The academic confidence result does not support our original hypothesis of a negative relationship between screen time and academic performance.
 
 <p align="center">
-  <img src="presentation/Screen_Time_In_Relation_To_Sleep_Quality_And_Academic_Confidence.png" width="500">
+  <img src="presentation/fig3_caapstone.png" width="500">
 </p>
 
 <p align="center"><strong>Figure 3,4:Screen time in relation to Sleep Quality and Academic Confidence</strong></p>
