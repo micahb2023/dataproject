@@ -37,14 +37,19 @@ We interpreted correlation coefficients as measures of association. A positive c
 
 In figures 1 and 2, we look at the relationship between screen time, stress, and overall happiness. The plot shows a strong positive correlation for screen time and stress, with the **$R^2$** value being 0.73. The other plot between screen time and happiness shows a strong negative correlation, with the **$R^2$** value being -0.7. This shows that there is a strong relationship between sleep time, stress, and screen time. 
 
-![Screen time, stress, and happiness](presentation/Screen_Time_with_Stress_and_Happiness.png)
+<p align="center">
+  <img src="presentation/Screen_Time_with_Stress_and_Happiness.png" width="500">
+</p>
 <p align="center"><strong>Figure 1,2: Relationships between screen time, stress, and happiness</strong></p>
 
 Figure 3 shows a downward trend between daily screen time and sleep quality. People with longer screen time generally reported lower sleep quality scores. Figure 4 shows that students with high academic confidence had an average screen time of about 5.8 hours per day, compared with 4.1 hours for students with low academic confidence.
 
 Overall, longer daily screen time was associated with lower sleep quality but higher academic confidence. The academic confidence result does not support our original hypothesis of a negative relationship between screen time and academic performance.
 
-![Screen Time and Well-Being](presentation/Screen_Time_In_Relation_To_Sleep_Quality_And_Academic_Confidence.png)
+<p align="center">
+  <img src="presentation/Screen_Time_In_Relation_To_Sleep_Quality_And_Academic_Confidence.png" width="500">
+</p>
+
 <p align="center"><strong>Figure 3,4:Screen time in relation to Sleep Quality and Academic Confidence</strong></p>
 
 
