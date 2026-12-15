@@ -65,10 +65,10 @@ Figure 6 shows the relationship between sleep quality and happiness. The upward 
 Overall, these findings support our hypothesis that higher sleep quality is associated with lower stress and greater happiness. The results suggest that sleep quality is an important factor to consider when examining mental well-being.
 
 <p align="center">
-  <img src="presentation/Slee_Quality_And_Happiness.png" width="500">
+  <img src="presentation/Sleep_Quality_And_Happiness.png" width="500">
 </p>
 
-![Sleep Quality and Happiness](presentation/Slee_Quality_And_Happiness.png)
+![Sleep Quality and Happiness](presentation/Sleep_Quality_And_Happiness.png)
 <p align="center"><strong>Figure 6: Relationship between sleep quality and happiness</strong></p>
 
 Figure 6 shows a strong positive relationship between sleep duration and mental health scores (r = 0.78537). Students who reported more hours of sleep generally also reported higher mental health scores. Figure 7 shows a similar pattern across the Overall_Impact categories: the median sleep duration is lowest in the Negative group, higher in the Neutral group, and highest in the Positive group. Together, these plots show that longer sleep is associated with higher mental health scores and more positive reported Overall_Impact in this dataset.
