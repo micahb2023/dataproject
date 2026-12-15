@@ -35,7 +35,7 @@ We interpreted correlation coefficients as measures of association. A positive c
 
 ## Results and Discussion
 
-![Screen time, stress, and happiness](presentation/Screen_Time_Stress_and_Happiness.png)
+![Screen time, stress, and happiness](presentation/Screen_Time_with_Stress_and_Happiness.png)
 <p align="center"><strong>Figure 4: Relationships between screen time, stress, and happiness</strong></p>
 
 The scatter plot shows a downward trend between daily screen time and sleep quality. People with longer screen time generally reported lower sleep quality scores. The bar chart shows that students with high academic confidence had an average screen time of about 5.8 hours per day, compared with 4.1 hours for students with low academic confidence.
