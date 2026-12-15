@@ -35,6 +35,8 @@ We interpreted correlation coefficients as measures of association. A positive c
 
 ## Results and Discussion
 
+In figures 1 and 2, we look at the relationship between screen time, stress, and overall happiness. The plot shows a strong positive correlation for screen time and stress, with the **$R^2$** value being 0.73. The other plot between screen time and happiness shows a strong negative correlation, with the **$R^2$** value being -0.7. This shows that there is a strong relationship between sleep time, stress, and screen time. 
+
 ![Screen time, stress, and happiness](presentation/Screen_Time_with_Stress_and_Happiness.png)
 <p align="center"><strong>Figure 1,2: Relationships between screen time, stress, and happiness</strong></p>
 
