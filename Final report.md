@@ -34,20 +34,24 @@ For the Mental Health and Social Media Balance dataset, we calculated correlatio
 We interpreted correlation coefficients as measures of association. A positive coefficient indicates that two variables tend to increase together, while a negative coefficient indicates that one tends to decrease as the other increases. 
 
 ## Results and Discussion
+
+![Screen time, stress, and happiness](presentation/Screen_Time_Stress_and_Happiness.png)
+
 The scatter plot shows a downward trend between daily screen time and sleep quality. People with longer screen time generally reported lower sleep quality scores. The bar chart shows that students with high academic confidence had an average screen time of about 5.8 hours per day, compared with 4.1 hours for students with low academic confidence.
 
 Overall, longer daily screen time was associated with lower sleep quality but higher academic confidence. The academic confidence result does not support our original hypothesis of a negative relationship between screen time and academic performance.
 
-<p align="center"><strong>Figure 1
+![Screen Time and Well-Being](presentation/Screen_Time_In_Relation_To_Sleep_Quality_And_Academic_Confidence.png)
+<p align="center"><strong>Figure 1,2:Screen time in relation to Sleep Quality and Academic Confidence</strong></p>
 
 The scatter plot shows a strong positive relationship between sleep duration and mental health scores (r = 0.78537). Students who reported more hours of sleep generally also reported higher mental health scores. The box plot shows a similar pattern across the Overall_Impact categories: the median sleep duration is lowest in the Negative group, higher in the Neutral group, and highest in the Positive group. Together, these plots show that longer sleep is associated with higher mental health scores and more positive reported Overall_Impact in this dataset.
 
 We found a strong positive correlation between sleep duration and mental health scores (r = 0.78537).
 
-![Scatter plot of sleep duration and mental health score](Sleep_Duration_and_Mental_Health_Score.png)
+![Scatter plot of sleep duration and mental health score](presentation/Sleep_Duration_and_Mental_Health_Score.png)
 <p align="center"><strong>Figure : Sleep duration and mental health scores</strong></p>
 
-![Box plot of sleep duration by Overall Impact](Sleep_Duration_by_Overall_Impact.png)
+![Box plot of sleep duration by Overall Impact](presentation/Sleep_Duration_by_Overall_Impact.png)
 <p align="center"><strong>Figure : Sleep duration by Overall Impact</strong></p>
 
 
