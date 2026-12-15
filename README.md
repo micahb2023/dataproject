@@ -78,5 +78,14 @@ Our project had several challenges and limitations:
 
 ## Reference
 
-How Much Sleep Do You Really Need? - National Sleep Foundation: 
+- How Much Sleep Do You Really Need? - National Sleep Foundation: 
 https://www.thensf.org/how-many-hours-of-sleep-do-you-really-need/
+## References
+
+- About Sleep - Centers for Disease Control and Prevention (2024): [https://www.cdc.gov/sleep/about/](https://www.cdc.gov/sleep/about/)
+
+- Social Media Use, Mental Health and Sleep: A Systematic Review with Meta-Analyses - Ahmed et al. (2024): [https://doi.org/10.1016/j.jad.2024.08.193](https://doi.org/10.1016/j.jad.2024.08.193)
+
+- Impact of Social Media on Health - Kaggle: [https://www.kaggle.com/datasets/sumeakash/impact-of-social-media-on-health](https://www.kaggle.com/datasets/sumeakash/impact-of-social-media-on-health)
+
+- Mental Health and Social Media Balance Dataset - Kaggle: [https://www.kaggle.com/datasets/prince7489/mental-health-and-social-media-balance-dataset](https://www.kaggle.com/datasets/prince7489/mental-health-and-social-media-balance-dataset)
